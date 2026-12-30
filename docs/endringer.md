@@ -2,6 +2,7 @@
 
 ## 30. desember 2026
 
+- `!node` viser strøk, kommune og koordinater for repeatere, slik eieren har satt dem på kartet. Aldri for personlige noder, og aldri adresser.
 - `!node` viser også høyden, når repeateren først ble hørt, plassen i trafikk, om klokka er feil, og signalet mellom naboene.
 - `!repeater` tar også navnet på en repeater: `!repeater NO-1234 Eksempel`.
 - Skriver du `!help` i `#bot`, får du også en kort oversikt [privat](kommandoer/andre-boter.md).

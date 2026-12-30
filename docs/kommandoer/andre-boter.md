@@ -53,7 +53,7 @@ Eksempel C
 | `!sti`, `!path`, `!zoom`, `!rute`, `!test` | Veien med navn, rekkevidde og kart, og hvem som hørte deg direkte |
 | `!naboar`, `!naboer`, `!mt` | Alle som hørte deg direkte, og de lengst unna |
 | `!status` | Om nettet virker, og en sjekk av noden din |
-| `!finn`, `!node` og et navn | Sist hørt, trafikk, høyde, alder, klokke, dekning, regioner, kart og naboer med signal |
+| `!finn`, `!node` og et navn | Sist hørt, trafikk, sted med koordinater (bare repeatere), høyde, alder, klokke, dekning, regioner, kart og naboer med signal |
 | `!whoami` | Det nettet vet om din egen node, og en sjekk av oppsettet |
 | `!region`, `!region Drammen` | Scopet du brukte, og hvilke repeaterne slipper gjennom |
 | `!meg` | [Dine tall](din-node.md#meg) for det siste døgnet |
