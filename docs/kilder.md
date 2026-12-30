@@ -1,0 +1,24 @@
+# Datakilder
+
+| Kilde | Brukes til |
+|---|---|
+| [MET Norge](https://api.met.no/) | Vær, sol og måne, luftkvalitet, farevarsler |
+| [NVE](https://www.varsom.no/) | Flom, jordskred og snøskred |
+| [NOAA](https://www.swpc.noaa.gov/) | Ventet Kp for nordlys |
+| [Entur](https://developer.entur.org/) | Avganger og reiser |
+| [Kartverket](https://www.kartverket.no/) | Stedsnavn, høyder og kommuner |
+| [DSB](https://www.dsb.no/) | Offentlige tilfluktsrom |
+| [NRK](https://www.nrk.no/) | Titler og lenker til nyheter |
+| [OsloFjordMesh](https://corescope.eth0.no/) | Noder, pakker og hvem som hørte hva |
+| [meshlink.no](https://meshlink.no/) | Beregnet dekning, regioner i bruk, nye repeatere og vekst |
+
+## Kreditering
+
+Tallene om nettet kommer fra frivillige som driver lyttere, samlet av **OsloFjordMesh**. Dekning, vekst og regioner i bruk er fra **meshlink.no**, som deler [åpne data](https://meshlink.no/data/). Boten er ikke tilknyttet noen av dem.
+
+## Usikkerhet
+
+- **«Ikke hørt»** betyr at ingen lytter har hørt noden. Den kan virke likevel.
+- **Dekning** er beregnet fra terreng, ikke målt.
+- **Sikt og høyde** tar ikke med trær og bygninger.
+- **Nordlys** er et grovt anslag.

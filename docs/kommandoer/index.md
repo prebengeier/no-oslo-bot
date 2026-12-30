@@ -1,0 +1,55 @@
+# Kommandoer
+
+I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem uten, eller spørre med vanlige ord.
+
+## Alle kommandoene
+
+| Kommando | Svar | Side |
+|---|---|---|
+| `!vær Hamar` | Været nå og resten av dagen | [Vær](vaer.md) |
+| `!timevarsel Hamar` | Time for time, omtrent to døgn | [Vær](vaer.md#timevarsel) |
+| `!sol Tromsø` | Sol opp og ned, og månen | [Vær](vaer.md#sol) |
+| `!nordlys Tromsø` | Sjansen for nordlys i kveld | [Vær](vaer.md#nordlys) |
+| `!luft Oslo` | Luftforurensning | [Vær](vaer.md#luft) |
+| `!avgang Sinsen` | Neste avganger | [Reise](reise.md#avgang) |
+| `!reise Sinsen til Oslo S` | Reiseforslag | [Reise](reise.md#reise) |
+| `!fare Finse` | Varsler om vær, flom og skred | [Fare](fare.md#fare) |
+| `!tilfluktsrom Moss` | Nærmeste offentlige tilfluktsrom | [Fare](fare.md#tilfluktsrom) |
+| `!nyheter`, `!nyheter Bergen` | Saker fra NRK | [Nyheter](nyheter.md) |
+| `!rekkevidde` | Hvem som hørte deg | [Din node](din-node.md#rekkevidde) |
+| `!spor` | Veien meldingen din tok | [Din node](din-node.md#spor) |
+| `!feil` | Er det nettet eller meg? | [Din node](din-node.md#feil) |
+| `!meg` | Dine egne tall, bare privat | [Din node](din-node.md#meg) |
+| `!repeater Moss` | Nærmeste aktive repeatere | [Nettet](nettet.md#repeater) |
+| `!dekning Moss` | Repeatere rundt et sted | [Nettet](nettet.md#dekning) |
+| `!nye`, `!nye Moss` | Repeatere som nettopp er satt opp | [Nettet](nettet.md#nye) |
+| `!utvid Hamar` | Gode steder for en ny repeater | [Nettet](nettet.md#utvid) |
+| `!sikt A til B` | Om terrenget gir fri radiosikt | [Nettet](nettet.md#sikt) |
+| `!høyde Røverkollen` | Høyde og sikt til repeatere | [Nettet](nettet.md#hoyde) |
+| `!nett`, `!puls`, `!rekord`, `!helse` | Tall om nettet | [Nettet](nettet.md#statistikk) |
+| `!scope`, `!kanaler`, `!oppsett` | Oppsett og kanaler | [Nettet](nettet.md#oppsett) |
+| `!hjelp`, `!hjelp reise` | Oversikt, eller eksempler på et tema | |
+
+## Hjelp på et tema
+
+Skriv `!hjelp` og et av ordene for å få eksempler:
+
+`vær` `himmel` `luft` `avgang` `reise` `fare` `tilfluktsrom` `nyheter` `mesh` `rekkevidde` `spor` `feil` `statistikk` `repeater` `utvid` `terreng` `scope` `kanaler` `oppsett` `boten`
+
+## Gode triks
+
+- **Bare stedsnavnet:** `!tønsberg` gir «Mente du !vær Tønsberg?».
+- **Flere steder med samme navn:** Legg til kommunen, som `!vær Nes, Ringsaker`.
+- **Dager:** `i morgen`, `i overmorgen` og ukedager virker for `!vær` og `!timevarsel`.
+- **Uten sted** gjelder mange av svarene Oslo. Deler du posisjonen, får du svaret for der du er på direkte melding.
+
+## Det andre boter svarer på { #andre-boter }
+
+Kommandoer som `!ping`, `!zoom`, `!path`, `!rute`, `!test`, `!mt`, `!naboer`, `!node`, `!whoami`, `!region` og `!status` hører til andre boter på nettet. De svarer i kanalen. no-oslo-bot skriver ikke der, men kan sende deg et utfyllende svar privat.
+
+| Kommando | Privat svar |
+|---|---|
+| `!ping` | Hopp, signal, scope og veien til boten |
+| `!node Holmenkollen` | Sist hørt, trafikk, beregnet dekning, regioner og kartlenke |
+| `!whoami` | Det samme for din egen node |
+| `!region Drammen` | Hvilke scope repeaterne der slipper gjennom |

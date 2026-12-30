@@ -1,0 +1,37 @@
+# Personvern
+
+MeshCore-kanaler med åpne navn, som `#bot`, `#oslo` og `Public`, kan leses av alle. Regn med at det du skriver der, er offentlig. Private meldinger til boten behandles strengere.
+
+## Hva som lagres { #lagring }
+
+| Hva | Lagres | Hvor lenge |
+|---|---|---|
+| Spørsmål til boten i `#bot` | Tid, navn på avsender, tekst og svaret i kanalen | 30 dager |
+| Private spørsmål | Tid og type spørsmål. **Ikke** navn, tekst eller svar | 30 dager |
+| Svar sendt privat | Lagres ikke | |
+| Posisjonen din | Lagres ikke | |
+| `stopp` | Starten på den offentlige nøkkelen din, så boten husker valget | Til du skriver `start` |
+| Svar i `#oslo` og `#ostlandet` | Starten på den offentlige nøkkelen, for å telle mot grensen | Til midnatt |
+| Meldinger boten ikke svarer på | Lagres ikke | |
+
+Alt lagres på maskinen boten kjører på.
+
+## Posisjon { #posisjon }
+
+- Boten bruker posisjonen din når du skriver `her`, eller spør privat uten å nevne et sted.
+- Deler noden din posisjon, brukes den. Ellers kan boten anslå området grovt ut fra hvilke repeatere som hørte meldingene dine i de åpne kanalene.
+- Svaret går bare privat, og du får beskjed når den delte posisjonen er brukt.
+- Boten svarer aldri på hvor andre personer er. `!node` viser ikke hvor personlige noder befinner seg.
+
+!!! tip "Vil du ikke dele posisjonen?"
+    Slå av deling av posisjon i MeshCore-appen, og send et nytt advert.
+
+## Hvem får se spørsmålet ditt?
+
+- **Stedsnavn** sendes til tjenesten som svarer, for eksempel MET eller Entur, uten navnet ditt.
+- **Språkmodellen** kjører lokalt på samme maskin. Spørsmål sendes ikke til en skytjeneste for kunstig intelligens.
+- **Den som driver boten,** kan se det som lagres i tabellen over, og får varsel når noen omtaler boten eller den som driver den i de åpne kanalene.
+
+## Slå av
+
+Skriv `stopp` til boten privat. Se [Når boten svarer](regler.md#stopp). Ønsker du noe slettet, si fra i en [sak på GitHub](https://github.com/prebengeier/no-oslo-bot/issues). Ikke skriv noe privat der, for sakene er offentlige.

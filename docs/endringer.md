@@ -1,0 +1,22 @@
+# Endringer
+
+## 30. desember 2026
+
+- Ny kommando `!nye` for repeatere som nettopp er satt opp.
+- Ny kommando `!feil` med nettstatus, sjekk av egen node og oppskrifter.
+- Sjekk av nye noder folk forteller om i `#oslo` og `#ostlandet`.
+- Private svar på `!ping`, `!node` og annet andre boter svarer på.
+- Tall fra meshlink.no om dekning, regioner, lufttid og vekst.
+- Ett tips om dagen i `#bot`.
+- Rettet: Finse, Trysil, Galdhøpiggen og flere andre navn ga feil sted, også for `!fare`.
+- Denne dokumentasjonen.
+
+## 29. desember 2026
+
+- `!spor`, `!utvid`, `!rekord`, `!puls`, `!helse` og `!meg`.
+- Private svar på spørsmål i `#oslo` og `#ostlandet`.
+- Forstår flere formuleringer og synonymer.
+
+## 28. desember 2026
+
+- Boten svarer når noen spør. De faste sendingene morgen og kveld ble fjernet.

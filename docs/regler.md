@@ -1,0 +1,73 @@
+# Når boten svarer
+
+Lufta deles av alle på nettet. Derfor er utgangspunktet at boten tier, og at den bare sender når reglene under er oppfylt. Er det tvil, sender den ingenting.
+
+## Hvor den svarer
+
+| Sted | Hva som skal til | Hva kanalen får |
+|---|---|---|
+| `#bot` | Meldingen starter med `!` eller `@no-oslo-bot` | Én kort melding |
+| Direkte melding | At du skriver til den | Ingenting |
+| `#oslo`, `#ostlandet` | [Den strenge regelen](#streng-regel) er oppfylt | Ingenting |
+| `#oslo`, `#ostlandet` | Noen forteller om en [ny node](#nye-noder) | Én kort melding |
+| Andre kanaler | Svarer aldri | Ingenting |
+
+Alle meldinger fra boten starter med `[bot]` og er på høyst 130 byte.
+
+## Når et spørsmål i #oslo og #ostlandet får svar (streng regel) { #streng-regel }
+
+Ingen har bedt boten om noe i disse kanalene. **Alle** kravene må være oppfylt:
+
+1. Meldingen har et spørsmålstegn og er mellom 8 og 140 tegn.
+2. Den er ikke rettet til en annen med `@`, har ingen lenke og er ikke en kommando.
+3. Den ser ikke ut til å være stilt til én bestemt person, for eksempel med «du» eller «din».
+4. Den handler om noe boten kan svare på.
+5. Den nevner et sted som finnes, når temaet krever det.
+6. Boten kjenner noden til den som spør, så svaret kan sendes privat.
+7. Personen har ikke skrevet `stopp`, og har ikke nådd grensen på ti svar i døgnet.
+
+Språkmodellen brukes ikke her. Svaret går **bare på direkte melding**.
+
+## Nye noder { #nye-noder }
+
+Forteller noen i `#oslo` eller `#ostlandet` at en node eller repeater er satt opp, sjekker boten om nettet hører den. Kanalen får én kort melding, og eieren får tallene privat.
+
+| Situasjon | I kanalen | Privat |
+|---|---|---|
+| Noden er hørt | Når den ble hørt, og antall naboer | Trafikk, dekning, naboer og råd om oppsettet |
+| Noden er ikke hørt ennå | At den ikke er hørt, og hva du kan gjøre | Sjekkliste |
+| Uklart hvilken node det er | Ingenting | Spørsmål om navnet |
+| Planer, spørsmål om andres noder og lignende | Ingenting | Ingenting |
+
+Hver node omtales høyst én gang i måneden i kanalen, og det sendes høyst tre slike meldinger i døgnet.
+
+## Dagens tips
+
+Kl. 12 kan boten sende ett tips i `#bot` om hva den kan hjelpe med. Det er det eneste den sender uten at noen har skrevet noe først.
+
+- Tipset hoppes over når boten har svart i kanalen de siste to timene.
+- Det sendes ikke etter kl. 12.10, og aldri mer enn én gang om dagen.
+
+## Det andre boter svarer på
+
+På [`!ping`, `!node` og lignende](kommandoer/index.md#andre-boter) skriver boten aldri i kanalen. Den kan svare privat, høyst ti ganger i døgnet til hver person.
+
+## Grenser
+
+| Grense | Verdi |
+|---|---|
+| Svar i alt | 80 i døgnet |
+| Spørsmål fra samme person i `#bot` | 6 på ti minutter |
+| Spørsmål fra samme person privat | 15 på ti minutter |
+| Samme spørsmål i kanalen | Hvert femte minutt, hvert minutt for reise, avganger og rekkevidde |
+| Pause mellom to svar i kanalen | Minst 10 sekunder |
+| Private meldinger per spørsmål | Normalt høyst 4 |
+| Forslag av typen «Mente du …?» | 15 i døgnet |
+
+Har noen andre nettopp fått det samme svaret i kanalen, får du det privat i stedet.
+
+Får boten ikke kvittering på en privat melding, venter den et døgn før den prøver å svare deg privat på noe du skriver i en kanal. Skriver du til den direkte, prøver den med en gang.
+
+## Slå den av { #stopp }
+
+Skriv `stopp` til boten på direkte melding. Da svarer den ikke lenger på det du skriver i `#oslo` og `#ostlandet`, eller på `!ping` og lignende. Skriv `start` for å angre.

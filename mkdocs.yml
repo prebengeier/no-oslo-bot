@@ -1,0 +1,78 @@
+site_name: no-oslo-bot
+site_description: Dokumentasjon for no-oslo-bot, en svarbot på MeshCore-nettet rundt Oslo
+site_url: https://prebengeier.github.io/no-oslo-bot/
+repo_url: https://github.com/prebengeier/no-oslo-bot
+repo_name: prebengeier/no-oslo-bot
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: nb
+  font: false
+  icon:
+    logo: material/radio-tower
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Bytt til mørk visning
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Bytt til lys visning
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - content.action.edit
+    - content.code.copy
+    - search.highlight
+    - toc.follow
+
+plugins:
+  - search:
+      lang: "no"
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+nav:
+  - Hjem: index.md
+  - Kom i gang: kom-i-gang.md
+  - Kommandoer:
+      - kommandoer/index.md
+      - Vær og himmel: kommandoer/vaer.md
+      - Reise: kommandoer/reise.md
+      - Fare og beredskap: kommandoer/fare.md
+      - Nyheter: kommandoer/nyheter.md
+      - Din node: kommandoer/din-node.md
+      - Nettet: kommandoer/nettet.md
+  - Når boten svarer: regler.md
+  - Personvern: personvern.md
+  - Slik virker den: slik-virker-den.md
+  - MeshCore i Norge: meshcore.md
+  - Spørsmål og svar: faq.md
+  - Prosjektet:
+      - Datakilder: kilder.md
+      - Endringer: endringer.md
+
+validation:
+  anchors: warn
+  links:
+    absolute_links: warn
+    unrecognized_links: warn
