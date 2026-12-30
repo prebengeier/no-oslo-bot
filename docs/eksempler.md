@@ -163,6 +163,8 @@ Antenner 3 m, uten trær og hus
 
 ## Hvordan står det til med nettet?
 
+Batteriet til en node ser du med `!batteri Liartoppen`, når [tallene er delt](kommandoer/nettet.md#batteri).
+
 | Spør om | Kommando |
 |---|---|
 | Hvor mange repeatere finnes det? | `!nett` |
@@ -229,6 +231,8 @@ Kl. 00 til 24, travlest 22-24
     !feil repeater
     !nye
     ```
+
+    Har den MeshCore 1.19, kan boten [følge med på batteriet](repeater.md#del-batteri).
 
     Vil du ha beskjed hvis den blir taus, skriver du `følg` og navnet til boten privat.
 

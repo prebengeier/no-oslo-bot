@@ -18,6 +18,10 @@ Boten sender selv et advert hver sjette time, så nye noder får den som kontakt
 
 Fordi andre boter alt gjør det. Du får i stedet et mer utfyllende svar privat. Se [Andre boters kommandoer](kommandoer/andre-boter.md).
 
+## Hvorfor finner den ikke batteriet til repeateren?
+
+Repeatere sender ikke batteriet sitt åpent. Boten har bare tall fra observere, og fra repeatere der eieren har [meldt seg på](repeater.md#del-batteri). Se [Batteri og oppetid](kommandoer/nettet.md#batteri).
+
 ## Hvilket scope skal jeg bruke?
 
 På Østlandet `no-ost`, og `no` for hele landet. Bruk ikke `oslo`. Skriv `!scope` og stedet ditt for et råd som gjelder der du er. Se [Scope og region](meshcore.md#scope).

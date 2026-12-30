@@ -13,6 +13,7 @@ MeshCore-kanaler med åpne navn, som `#bot`, `#oslo` og `Public`, kan leses av a
 | `stopp` | Starten på den offentlige nøkkelen din, så boten husker valget | Til du skriver `start` |
 | Råd om scope | Starten på den offentlige nøkkelen din, scopet og tiden, så du ikke får samme råd igjen | Fjernes når et nytt råd sendes etter 30 dager |
 | Repeatere du følger | Starten på den offentlige nøkkelen din og navnet på repeaterne | Til du skriver `slutt å følge` |
+| Repeatere du [deler batteriet til](#batteri) | Starten på den offentlige nøkkelen din, navnet på repeateren, lesepassordet og målingene | Målinger i 30 dager. Alt slettes når du skriver `slutt å dele` |
 | Svar i `#oslo`, `#ostlandet` og `Public` | Starten på den offentlige nøkkelen, for å telle mot grensen | Til midnatt |
 | Andre spørsmål i `#bot`, `#oslo`, `#ostlandet` og `Public` | Tid, kanal, teksten og om boten forsto den. **Ikke** hvem som spurte | 30 dager |
 | Vanlig prat, og meldinger til en bestemt person | Lagres ikke | |
@@ -41,6 +42,17 @@ Boten endrer seg ikke av seg selv. Den som driver den, ser på listen og legger 
 
 !!! tip "Vil du ikke dele posisjonen?"
     Slå av deling av posisjon i MeshCore-appen, og send et nytt advert.
+
+## Batteri og lesepassord { #batteri }
+
+Dette gjelder bare deg som selv har [meldt på en repeater](repeater.md#del-batteri).
+
+- Lesepassordet lagres **lesbart** på maskinen boten kjører på, fordi boten må logge inn på nytt for hver måling. Den som driver boten, kan derfor se det.
+- Bare `ro.password` godtas. Admin- og gjestepassord avvises og lagres ikke.
+- Meldinger med passord lagres ikke i databasen eller loggen. Skriver du passordet i en åpen kanal, kan likevel alle lese det der. Da må du bytte det.
+- Tallene er bare for deg til du skriver `batteri for alle`.
+
+Tall fra observere hentes fra CoreScope, der de alt er åpne. De lagres ikke, bortsett fra når de står i et svar i `#bot`.
 
 ## Det boten leser fra meldingen din
 

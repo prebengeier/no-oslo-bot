@@ -2,6 +2,8 @@
 
 ## 30. desember 2026
 
+- Ny kommando [`!batteri`](kommandoer/nettet.md#batteri): spenning og oppetid for observere, og for repeatere der eieren deler tallene.
+- [Del batteriet til din egen repeater](repeater.md#del-batteri), og få varsel privat når det er lavt. Krever MeshCore 1.19.
 - `!node` viser strøk, kommune og koordinater for repeatere, slik eieren har satt dem på kartet. Aldri for personlige noder, og aldri adresser.
 - `!node` viser også høyden, når repeateren først ble hørt, plassen i trafikk, om klokka er feil, og signalet mellom naboene.
 - `!repeater` tar også navnet på en repeater: `!repeater NO-1234 Eksempel`.

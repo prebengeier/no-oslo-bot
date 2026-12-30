@@ -24,6 +24,43 @@ nRF52-kort bruker langt mindre strøm enn ESP32-kort som Heltec V3 og V4. Det er
 
 Synker batteriet i desember, er det altså ofte normalt. Spørsmålet er om det holder til sola er tilbake.
 
+## Del batteriet til repeateren din { #del-batteri }
+
+Boten kan måle batteri, temperatur og oppetid på repeateren din to ganger i døgnet, og si fra privat når spenningen blir lav. Det er frivillig, og tallene er bare for deg til du velger noe annet.
+
+*Nytt 30. desember 2026. Påmeldingen er ikke prøvd mot mange repeatere ennå, så si gjerne fra om noe ikke virker.*
+
+**Du trenger** MeshCore 1.19 eller nyere på repeateren, og at boten når den over radio.
+
+1. Sett et eget lesepassord på repeateren, på høyst 15 tegn og uten mellomrom:
+
+    ```text
+    set ro.password <lesepassord>
+    ```
+
+2. Skriv til boten på **direkte melding**, aldri i en kanal:
+
+    ```text
+    del batteri NO-0000 Eksempel passord <lesepassord>
+    ```
+
+3. Boten logger inn og svarer med den første målingen.
+
+| Skriv privat | Virkning |
+|---|---|
+| `batteri NO-0000 Eksempel` | Siste måling |
+| `batteri for alle NO-0000 Eksempel` | Alle kan se tallene med `!batteri` |
+| `batteri for meg NO-0000 Eksempel` | Bare du ser dem |
+| `batterivarsel 3,2 NO-0000 Eksempel` | Varsel under 3,2 V. Grensen er 3,5 V fra start |
+| `slutt å dele NO-0000 Eksempel` | Sletter passordet og målingene |
+
+!!! warning "Bruk aldri adminpassordet"
+    Lesepassordet (`ro.password`) kan bare lese tall, ikke endre noe. Boten må lagre det lesbart for å kunne logge inn igjen, så bruk et passord du ikke har andre steder. Admin- og gjestepassord blir avvist og ikke lagret. Se [Personvern](personvern.md#batteri).
+
+- **Grenser:** Tre repeatere per person og 20 til sammen, så det ikke tar for mye sendetid.
+- **Feil passord:** Etter tre forsøk må du vente et døgn.
+- **LiFePO4-batterier** har lavere spenning. Sett varselet lavere, for eksempel til 3,1.
+
 ## Plassering og tillatelse { #plassering }
 
 Du trenger alltid ja fra den som eier stedet.

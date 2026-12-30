@@ -29,6 +29,8 @@ I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem u
 | `!utvid Hamar` | Gode steder for en ny repeater | [Nettet](nettet.md#utvid) |
 | `!solcelle Hamar` | Strøm fra et panel gjennom året | [Nettet](nettet.md#solcelle) |
 | `!prefiks`, `!prefiks 2F` | Ledige prefikser, eller hvem som bruker ett | [Nettet](nettet.md#prefiks) |
+| `!batteri Liartoppen` | Batteri og oppetid, når tallene er delt | [Nettet](nettet.md#batteri) |
+| `del batteri` | Del batteriet til din egen repeater. Bare privat | [Repeater](../repeater.md#del-batteri) |
 | `følg Holmenkollen` | Varsel når en repeater blir taus. Bare privat | [Din node](din-node.md#folg) |
 | `!sikt A til B` | Om terrenget gir fri radiosikt | [Nettet](nettet.md#sikt) |
 | `!høyde Røverkollen` | Høyde og sikt til repeatere | [Nettet](nettet.md#hoyde) |
@@ -44,7 +46,7 @@ I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem u
 
 Skriv `!hjelp` og et av ordene for å få eksempler:
 
-`vær` `himmel` `luft` `avgang` `reise` `fare` `tilfluktsrom` `nyheter` `mesh` `rekkevidde` `spor` `feil` `statistikk` `repeater` `utvid` `terreng` `scope` `råd` `observer` `kanaler` `oppsett` `boten`
+`vær` `himmel` `luft` `avgang` `reise` `fare` `tilfluktsrom` `nyheter` `mesh` `rekkevidde` `spor` `feil` `statistikk` `repeater` `utvid` `terreng` `scope` `råd` `telemetri` `observer` `kanaler` `oppsett` `boten`
 
 ## Gode triks
 

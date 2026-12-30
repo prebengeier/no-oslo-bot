@@ -12,7 +12,7 @@
 | [Kartverket](https://www.kartverket.no/) | Stedsnavn, høyder og kommuner |
 | [DSB](https://www.dsb.no/) | Offentlige tilfluktsrom |
 | [NRK](https://www.nrk.no/) | Titler og lenker til nyheter |
-| [OsloFjordMesh](https://corescope.eth0.no/) | Noder, pakker og hvem som hørte hva |
+| [OsloFjordMesh](https://corescope.eth0.no/) | Noder, pakker, hvem som hørte hva, og batteri og oppetid for observere |
 | [meshlink.no](https://meshlink.no/) | Beregnet dekning, regioner i bruk, nye repeatere og vekst |
 
 ## Kreditering
@@ -21,6 +21,7 @@ Tallene om nettet kommer fra frivillige som driver lyttere, samlet av **OsloFjor
 
 ## Usikkerhet
 
+- **Batteri** er spenningen noden selv oppgir. Noen noder oppgir ingenting eller feil tall.
 - **«Ikke hørt»** betyr at ingen lytter har hørt noden. Den kan virke likevel.
 - **Dekning** er beregnet fra terreng, ikke målt.
 - **Sikt og høyde** tar ikke med trær og bygninger.

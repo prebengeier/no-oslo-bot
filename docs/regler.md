@@ -72,6 +72,7 @@ Mandager kl. 12 kan boten sende ett tips i `#bot` om hva den kan hjelpe med, med
 
 - **Advert:** Hver sjette time, så nye folk kan få private svar.
 - **Varsel om repeatere:** Bare privat til dem som selv har skrevet [`følg`](kommandoer/din-node.md#folg).
+- **Målinger:** To ganger i døgnet, mellom kl. 8 og 22, til repeatere der eieren har [delt batteriet](repeater.md#del-batteri). Eieren får beskjed privat når spenningen er lav.
 
 ## Tidspunkter
 
@@ -97,6 +98,7 @@ Svaret kommer omtrent 16 sekunder etter spørsmålet, så de andre botene får s
 | Samme spørsmål i kanalen | Hvert femte minutt, hvert minutt for reise, avganger og rekkevidde |
 | Pause mellom to svar i kanalen | Minst 10 sekunder |
 | Private meldinger per spørsmål | Normalt høyst 4, og 3 for andre boters kommandoer |
+| Repeatere som måles | 3 per person, 20 i alt |
 | Forslag av typen «Mente du …?» | 15 i døgnet, bare privat |
 
 Har noen andre nettopp fått det samme svaret i kanalen, får du det privat i stedet.

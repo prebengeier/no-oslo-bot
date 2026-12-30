@@ -23,6 +23,31 @@ Nevner du ikke noe sted, som i «Er det dekning her?», åpnes kartet der noden 
 
 Kartet er beregnet ut fra terreng. Tallene i meldingen er avstand til repeatere. Ingen av delene er en måling av signalet. Den sikreste testen er å skrive `!dekning` i `#bot` når du er på stedet.
 
+## Batteri og oppetid { #batteri }
+
+```text title="!batteri Liartoppen"
+[bot] 🔋 NO-4130 Liartoppen
+4,14 V
+Meldt nå nettopp
+⏱ Oppe i 31 døgn
+📟 Heltec V3
+```
+
+Svaret kommer i `#bot`. Tallene har to kilder:
+
+| Kilde | Hvilke noder | Hva du får |
+|---|---|---|
+| CoreScope | Noder som er [observere](../meshcore.md#observer) | Spenning, oppetid og modell |
+| Eieren selv | Repeatere der eieren har [delt batteriet](../repeater.md#del-batteri) med alle | Spenning, endring siste døgn, temperatur og oppetid |
+
+De fleste repeatere er ingen av delene, og da finnes det ingen tall. Observere som er registrert som personlige noder, vises ikke.
+
+- **Spenningen** sier ikke hvor mange prosent som er igjen. Det kommer an på batteritypen.
+- **«Trolig i lader»** står når spenningen er over 4,25 V.
+- **Temperaturen** er som regel fra brikken i noden, ikke lufta ute.
+
+`!batteri` alene viser hvem som har delt tallene sine.
+
 ## Nye repeatere { #nye }
 
 `!nye` gir de sist oppdagede repeaterne i Norge, og `!nye Moss` de som er innen 60 km. Tallet på naboer viser om de har fått kontakt med nettet.
