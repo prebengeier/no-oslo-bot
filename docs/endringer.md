@@ -2,6 +2,7 @@
 
 ## 30. desember 2026
 
+- [Råd om å sette opp repeater](repeater.md): utstyr og pris, batteri i kulda, plassering og kanaler. Temaene kom fra spørsmål i kanalene.
 - Lagrer [spørsmål fra kanalene uten navn](personvern.md#laering) i 30 dager, for å lære hva den bør kunne svare på.
 - `!dekning` viser hvor mange som hørte deg direkte, og hvem.
 - Svarene slutter med 💡 og et forslag til neste spørsmål når det er plass. Det blir ingen ekstra meldinger.

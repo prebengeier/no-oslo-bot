@@ -189,6 +189,10 @@ Kl. 00 til 24, travlest 22-24
 | Hvordan virker scope? | `!scope forklar` |
 | Hvilke kanaler finnes? | `!kanaler` |
 | Hvordan deler jeg data med CoreScope? | `!observer` |
+| Hva koster en repeater? | `!råd utstyr` |
+| Tåler batteriet kulda? | `!råd batteri` |
+| Får jeg lov til å sette opp repeater på taket? | `!råd plassering` |
+| Hvordan legger jeg til flere kanaler? | `!råd kanal` |
 | Hva kan du hjelpe med? | `!hjelp` |
 
 ## Om boten selv

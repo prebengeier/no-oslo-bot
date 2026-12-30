@@ -31,7 +31,7 @@ Språkmodellen brukes ikke her. Svaret går **bare på direkte melding**.
 
 ## Spørsmål i Public { #public }
 
-I `Public` svarer boten bare **på direkte melding**, og bare på spørsmål om selve nettet: scope og region, deling av data, kanaler, radioinnstillinger, dekning, repeatere, sikt og høyde. Reglene er de samme som i `#oslo`, men strengere:
+I `Public` svarer boten bare **på direkte melding**, og bare på spørsmål om selve nettet: scope og region, deling av data, kanaler, radioinnstillinger, dekning, repeatere, råd om utstyr og plassering, sikt og høyde. Reglene er de samme som i `#oslo`, men strengere:
 
 - Høyst tre svar i døgnet til hver.
 - Vær, reise, nyheter og lignende svarer den ikke på der.
