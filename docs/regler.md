@@ -105,4 +105,4 @@ Får boten ikke kvittering på en privat melding, venter den et døgn før den p
 
 ## Slå den av { #stopp }
 
-Skriv `stopp` til boten på direkte melding. Da svarer den ikke lenger på det du skriver i `#oslo`, `#ostlandet` og `Public`, eller på `!ping` og lignende, og den gir deg ikke råd om scope. Skriv `start` for å angre.
+Skriv `stopp` til boten på direkte melding. Da svarer den ikke lenger på det du skriver i `#oslo`, `#ostlandet` og `Public`, eller på `!ping` og lignende, den gir deg ikke råd om scope, og den [lagrer ikke spørsmålene dine](personvern.md#laering) fra kanalene. Skriv `start` for å angre.

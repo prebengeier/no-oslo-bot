@@ -14,9 +14,21 @@ MeshCore-kanaler med åpne navn, som `#bot`, `#oslo` og `Public`, kan leses av a
 | Råd om scope | Starten på den offentlige nøkkelen din, scopet og tiden, så du ikke får samme råd igjen | Fjernes når et nytt råd sendes etter 30 dager |
 | Repeatere du følger | Starten på den offentlige nøkkelen din og navnet på repeaterne | Til du skriver `slutt å følge` |
 | Svar i `#oslo`, `#ostlandet` og `Public` | Starten på den offentlige nøkkelen, for å telle mot grensen | Til midnatt |
-| Meldinger boten ikke svarer på | Lagres ikke | |
+| Andre spørsmål i `#bot`, `#oslo`, `#ostlandet` og `Public` | Tid, kanal, teksten og om boten forsto den. **Ikke** hvem som spurte | 30 dager |
+| Vanlig prat, og meldinger til en bestemt person | Lagres ikke | |
 
 Alt lagres på maskinen boten kjører på.
+
+## Spørsmål som lagres for å gjøre boten bedre { #laering }
+
+Boten husker hva folk lurer på i de åpne kanalene, så den kan lære å svare på mer.
+
+- Bare meldinger med spørsmålstegn, eller som begynner med `!`.
+- Navnet ditt lagres ikke. Posisjoner, telefonnumre og nøkler byttes ut, og av lenker beholdes bare nettstedet.
+- Meldinger med `@` til en bestemt person lagres ikke.
+- Har du skrevet `stopp`, lagres ingenting fra deg.
+
+Boten endrer seg ikke av seg selv. Den som driver den, ser på listen og legger til svar.
 
 ## Posisjon { #posisjon }
 
