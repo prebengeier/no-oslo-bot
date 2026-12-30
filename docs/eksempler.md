@@ -113,6 +113,7 @@ Kilde: MET, NVE
 | Hva er rekkevidden min? | `!rekkevidde` |
 | Hvilken vei gikk meldingen min? | `!spor` |
 | Vis statistikken min | `!meg` |
+| Hvor mye er målt med wardriving? | `!målinger` |
 
 ## Hvorfor virker det ikke?
 

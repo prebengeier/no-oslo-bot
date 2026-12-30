@@ -23,6 +23,25 @@ Nevner du ikke noe sted, som i «Er det dekning her?», åpnes kartet der noden 
 
 Kartet er beregnet ut fra terreng. Tallene i meldingen er avstand til repeatere. Ingen av delene er en måling av signalet. Den sikreste testen er å skrive `!dekning` i `#bot` når du er på stedet.
 
+## Målinger fra #wardriving { #malinger }
+
+```text title="!målinger"
+[bot] 📏 #wardriving siste uke: 2 289 målinger fra 41 noder
+Hørt direkte oftest av:
+1. Sjøla
+2. Nordhue
+3. Spongdal
+```
+
+I `#wardriving` sender folk korte målinger mens de er på farten. Boten teller dem og ser hvilke repeatere som hørte dem direkte. Privat får du flere repeatere, med andel, og en lenke til dekningskartet hos meshlink.no.
+
+- **Hele landet:** Tallene gjelder alt OsloFjordMesh har hørt, også utenfor Oslo.
+- **Et utvalg:** Repeaterne regnes ut fra opptil 200 målinger, jevnt fordelt over uken.
+- **Ikke et mål på kvalitet:** En repeater kommer høyt når mange har målt i nærheten av den.
+- **Ikke for et bestemt sted:** De fleste målingene viser ikke hvor de er sendt fra. Bruk `!dekning Moss` for et sted.
+
+Boten viser aldri hvem som har målt, eller hvor de har vært. Se [Personvern](../personvern.md#malinger).
+
 ## Batteri og oppetid { #batteri }
 
 ```text title="!batteri Liartoppen"

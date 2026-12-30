@@ -156,7 +156,7 @@ Klokka kan nullstilles når noden mister strømmen. Den stilles igjen når du ko
 | `#bot` | Spør botene |
 | `#test` | Test signalet |
 | `#oslo`, `#ostlandet` | Prat i området |
-| `#wardriving` | Måling av dekning |
+| `#wardriving` | Måling av dekning. Se summene med [`!målinger`](kommandoer/nettet.md#malinger) |
 | `Public` | Felles for alle |
 
 ## Mer å lese

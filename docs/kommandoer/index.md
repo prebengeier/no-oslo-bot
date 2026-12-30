@@ -25,6 +25,7 @@ I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem u
 | `!meg` | Dine egne tall, bare privat | [Din node](din-node.md#meg) |
 | `!repeater Moss` | Nærmeste aktive repeatere | [Nettet](nettet.md#repeater) |
 | `!dekning Moss` | Repeatere rundt et sted | [Nettet](nettet.md#dekning) |
+| `!målinger` | Hvor mye som er målt i `#wardriving` | [Nettet](nettet.md#malinger) |
 | `!nye`, `!nye Moss` | Repeatere som nettopp er satt opp | [Nettet](nettet.md#nye) |
 | `!utvid Hamar` | Gode steder for en ny repeater | [Nettet](nettet.md#utvid) |
 | `!solcelle Hamar` | Strøm fra et panel gjennom året | [Nettet](nettet.md#solcelle) |

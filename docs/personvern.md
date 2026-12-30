@@ -54,6 +54,10 @@ Dette gjelder bare deg som selv har [meldt på en repeater](repeater.md#del-batt
 
 Tall fra observere hentes fra CoreScope, der de alt er åpne. De lagres ikke, bortsett fra når de står i et svar i `#bot`.
 
+## Målinger i #wardriving { #malinger }
+
+`!målinger` henter meldingene fra CoreScope, der de alt er åpne, og regner ut summer. Boten viser aldri navn, koordinater eller tidspunkter, og prøver ikke å tolke kodene i meldingene. En repeater nevnes bare når minst to ulike noder har nådd den. Selve målingene lagres ikke.
+
 ## Det boten leser fra meldingen din
 
 Når du skriver i `#bot`, ser boten veien meldingen tok, signalet, scopet og klokka i noden. Det brukes til å svare på `!spor`, `!ping` og lignende, og ligger bare i minnet til boten startes på nytt. Hvem som hørte meldingen, slås opp hos OsloFjordMesh, der det er åpent for alle.
