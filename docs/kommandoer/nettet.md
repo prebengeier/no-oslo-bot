@@ -28,6 +28,22 @@ Dette er avstand til repeatere, ikke en måling av signalet. Den sikreste testen
 
 Tallet er hvor mange flere mennesker som får dekning ute, beregnet ut fra terreng og folketall. Forslagene ble regnet ut 29. desember 2026 og dekker Sør-Norge. Test stedet med en node først, og spør grunneieren.
 
+## Strøm fra solcelle { #solcelle }
+
+```text title="!solcelle Hamar"
+[bot] 🔆 10 W panel, Hamar
+Per døgn i des: 4,2 Wh
+Svakest des 4,2 Wh, best april 24 Wh
+```
+
+Hvor mye strøm et loddrett panel mot sør gir i snitt per døgn. Skriv en annen størrelse til slutt, som `!solcelle Hamar 20W`. Privat får du alle månedene.
+
+Tallet er et snitt for 2001 til 2025, og en fjerdedel er trukket fra for tap. Skygge fra fjell, trær og snø er **ikke** med. Batteriet må klare flere mørke døgn på rad.
+
+## Prefikser { #prefiks }
+
+`!prefiks 2F` viser hvilke norske repeatere som har en nøkkel som starter på 2F. `!prefiks` alene viser hvilke som er ledige. Det betyr mest for dem som bruker 1 byte per hopp. Med [2 byte](../meshcore.md#path-hash) er prefikser sjelden delt.
+
 ## Radiosikt { #sikt }
 
 ```text title="!sikt Grefsenkollen til Nesoddtangen"
@@ -57,7 +73,7 @@ Beregningen tar med terreng, jordkrumning og 60 % av første Fresnel-sone. Trær
 |---|---|---|
 | `!nett` | Aktive repeatere og noder | De travleste, og dekningen i hele landet |
 | `!puls` | Når på døgnet det skrives mest | Per kanal, og hvor opptatt lufta er |
-| `!rekord` | Meldingen som nådde lengst siste døgn | De neste på lista |
+| `!lengst` | Meldingen som nådde lengst siste døgn | De neste på lista |
 | `!helse Moss` | Repeatere som har vært tause i over et døgn | Resten av lista |
 
 «Taus» betyr at ingen lytter har hørt repeateren. Den kan være nede, flyttet eller bare utenfor hørevidde.

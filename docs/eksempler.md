@@ -16,6 +16,7 @@ Du trenger ikke skrive helt likt. «Blir det regn i Moss?» og «Trenger jeg par
 | Hvor kaldt er det i Tromsø? | `!vær Tromsø` |
 | Hvor mye blåser det på Hvaler? | `!vær Hvaler` |
 | Når slutter det å regne i Moss? | `!timevarsel Moss` |
+| Regner det snart i Moss? | `!regn Moss` |
 
 ```text title="Når slutter det å regne på Hvaler?"
 [bot] Timevarsel Hvaler ons 30.12
@@ -36,6 +37,8 @@ Du trenger ikke skrive helt likt. «Blir det regn i Moss?» og «Trenger jeg par
 | Når er det fullmåne? | `!sol` |
 | Kan jeg se nordlys i Tromsø i kveld? | `!nordlys Tromsø` |
 | Er det mye svevestøv i Oslo? | `!luft Oslo` |
+| Hvilket fly er over Sinsen? | `!fly Sinsen` |
+| Hvordan er forholdene på HF? | `!hf` |
 
 ```text title="Når går sola ned i Bergen?"
 [bot] 🌅 Bergen i dag
@@ -139,6 +142,8 @@ Kilde: MET, NVE
 | Når radioen fra Grefsenkollen til Nesoddtangen? | `!sikt Grefsenkollen til Nesoddtangen` |
 | Har dere dekning i Sandvika? | `!dekning Sandvika` |
 | Hvilke repeatere er nær Moss? | `!repeater Moss` |
+| Hvor mye strøm gir et solcellepanel på Hamar? | `!solcelle Hamar` |
+| Hvilke prefikser er ledige? | `!prefiks` |
 
 ```text title="!utvid Askim"
 [bot] 🗼 Nær Askim, så mange flere får dekning:
@@ -158,7 +163,7 @@ Antenner 3 m, uten trær og hus
 |---|---|
 | Hvor mange repeatere finnes det? | `!nett` |
 | Når på døgnet er det mest aktivitet? | `!puls` |
-| Hvem nådde lengst i dag? | `!rekord` |
+| Hvem nådde lengst i dag? | `!lengst` |
 | Hvilke repeatere er nede? | `!helse` |
 | Hvilke repeatere er nye? | `!nye` |
 
@@ -212,6 +217,8 @@ Kl. 00 til 24, travlest 22-24
     !nye
     ```
 
+    Vil du ha beskjed hvis den blir taus, skriver du `følg` og navnet til boten privat.
+
 ??? example "Du er på farten og deler posisjonen"
     Skriv privat til boten:
 
@@ -226,7 +233,7 @@ Kl. 00 til 24, travlest 22-24
 | Spørsmål | Hvorfor |
 |---|---|
 | Priser, kjøp og meninger | Den har ingen kilde for det |
-| Strømprisen eller hva klokka er | Ikke lagt inn |
+| Strømprisen | Ikke lagt inn |
 | Vær utenfor Norge | Steder slås opp i Kartverkets register |
 | Skriv et dikt, eller svar med en bestemt tekst | Den setter bare sammen svar fra kildene |
 | Hvor en person er | Av hensyn til [personvernet](personvern.md#posisjon) |

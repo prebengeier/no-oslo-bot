@@ -11,6 +11,7 @@ MeshCore-kanaler med åpne navn, som `#bot`, `#oslo` og `Public`, kan leses av a
 | Svar sendt privat | Lagres ikke | |
 | Posisjonen din | Lagres ikke | |
 | `stopp` | Starten på den offentlige nøkkelen din, så boten husker valget | Til du skriver `start` |
+| Repeatere du følger | Starten på den offentlige nøkkelen din og navnet på repeaterne | Til du skriver `slutt å følge` |
 | Svar i `#oslo` og `#ostlandet` | Starten på den offentlige nøkkelen, for å telle mot grensen | Til midnatt |
 | Meldinger boten ikke svarer på | Lagres ikke | |
 

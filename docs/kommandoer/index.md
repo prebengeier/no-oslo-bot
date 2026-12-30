@@ -7,10 +7,13 @@ I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem u
 | Kommando | Svar | Side |
 |---|---|---|
 | `!vær Hamar` | Været nå og resten av dagen | [Vær](vaer.md) |
+| `!regn Moss` | Nedbør de neste par timene | [Vær](vaer.md#regn) |
 | `!timevarsel Hamar` | Time for time, omtrent to døgn | [Vær](vaer.md#timevarsel) |
 | `!sol Tromsø` | Sol opp og ned, og månen | [Vær](vaer.md#sol) |
 | `!nordlys Tromsø` | Sjansen for nordlys i kveld | [Vær](vaer.md#nordlys) |
 | `!luft Oslo` | Luftforurensning | [Vær](vaer.md#luft) |
+| `!fly Sinsen` | Nærmeste fly i lufta | [Vær](vaer.md#fly) |
+| `!hf` | Forhold på kortbølge | [Vær](vaer.md#hf) |
 | `!avgang Sinsen` | Neste avganger | [Reise](reise.md#avgang) |
 | `!reise Sinsen til Oslo S` | Reiseforslag | [Reise](reise.md#reise) |
 | `!fare Finse` | Varsler om vær, flom og skred | [Fare](fare.md#fare) |
@@ -24,9 +27,12 @@ I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem u
 | `!dekning Moss` | Repeatere rundt et sted | [Nettet](nettet.md#dekning) |
 | `!nye`, `!nye Moss` | Repeatere som nettopp er satt opp | [Nettet](nettet.md#nye) |
 | `!utvid Hamar` | Gode steder for en ny repeater | [Nettet](nettet.md#utvid) |
+| `!solcelle Hamar` | Strøm fra et panel gjennom året | [Nettet](nettet.md#solcelle) |
+| `!prefiks`, `!prefiks 2F` | Ledige prefikser, eller hvem som bruker ett | [Nettet](nettet.md#prefiks) |
+| `følg Holmenkollen` | Varsel når en repeater blir taus. Bare privat | [Din node](din-node.md#folg) |
 | `!sikt A til B` | Om terrenget gir fri radiosikt | [Nettet](nettet.md#sikt) |
 | `!høyde Røverkollen` | Høyde og sikt til repeatere | [Nettet](nettet.md#hoyde) |
-| `!nett`, `!puls`, `!rekord`, `!helse` | Tall om nettet | [Nettet](nettet.md#statistikk) |
+| `!nett`, `!puls`, `!lengst`, `!helse` | Tall om nettet | [Nettet](nettet.md#statistikk) |
 | `!scope`, `!kanaler`, `!oppsett` | Oppsett og kanaler | [Nettet](nettet.md#oppsett) |
 | `!hjelp`, `!hjelp reise` | Oversikt, eller eksempler på et tema | |
 | `!om` | Lenke til denne dokumentasjonen. Du kan også spørre «hvem har laget deg?» | [Slik virker den](../slik-virker-den.md#hvem) |
@@ -46,7 +52,7 @@ Skriv `!hjelp` og et av ordene for å få eksempler:
 
 ## Det andre boter svarer på { #andre-boter }
 
-Kommandoer som `!ping`, `!zoom`, `!path`, `!rute`, `!test`, `!mt`, `!naboer`, `!node`, `!whoami`, `!region` og `!status` hører til andre boter på nettet. De svarer i kanalen. no-oslo-bot skriver ikke der, men kan sende deg et utfyllende svar privat.
+Kommandoer som `!ping`, `!zoom`, `!path`, `!rute`, `!test`, `!mt`, `!naboer`, `!node`, `!whoami`, `!region`, `!status`, `!rekord`, `!radio` og `!tid` hører til andre boter på nettet. De svarer i kanalen. no-oslo-bot skriver ikke der, men kan sende deg et utfyllende svar privat.
 
 | Kommando | Privat svar |
 |---|---|

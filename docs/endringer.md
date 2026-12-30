@@ -2,6 +2,9 @@
 
 ## 30. desember 2026
 
+- Nytt, inspirert av meshcore-bot: `!regn`, `!fly`, `!hf`, `!prefiks`, `!solcelle` og `følg` for varsel om repeatere.
+- Svarene kommer raskere og kolliderer sjeldnere med spørsmålet på lufta.
+- `!rekord` heter nå `!lengst`, fordi en annen bot har `!rekord`.
 - Ny kommando `!nye` for repeatere som nettopp er satt opp.
 - Ny kommando `!feil` med nettstatus, sjekk av egen node og oppskrifter.
 - Sjekk av nye noder folk forteller om i `#oslo` og `#ostlandet`.

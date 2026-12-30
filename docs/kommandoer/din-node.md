@@ -69,3 +69,22 @@ Oppskrifter steg for steg:
 ## Dine tall { #meg }
 
 `!meg` viser hvor mange meldinger du har sendt det siste døgnet og hvor langt de nådde. Svaret kommer **bare privat**, aldri i kanalen.
+
+## Få varsel når en repeater blir taus { #folg }
+
+Skriv dette til boten på **direkte melding**:
+
+```text
+følg Holmenkollen
+```
+
+| Skriv | Virkning |
+|---|---|
+| `følg` og et navn eller en kode | Du får beskjed når ingen lyttere har hørt repeateren på 12 timer, og når den er tilbake |
+| `følger` | Lista di |
+| `slutt å følge Holmenkollen` | Fjerner den fra lista |
+| `slutt å følge` | Fjerner alle |
+
+- Du kan følge opptil tre repeatere, og får én beskjed per hendelse, mellom kl. 8 og 22.
+- Bare repeatere og rom kan følges, aldri personlige noder.
+- Er det lytterne som er nede, sier boten ikke fra.

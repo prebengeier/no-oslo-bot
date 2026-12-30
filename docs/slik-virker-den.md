@@ -44,4 +44,4 @@ Modellen er `gemma4:e4b` og kjører lokalt med Ollama. Den velger en kommando og
 
 Boten er et hobbyprosjekt laget og drevet av [prebengeier](https://github.com/prebengeier), med hjelp fra Claude til koden og dokumentasjonen. Den er ikke tilknyttet MeshCore, OsloFjordMesh eller meshlink.no.
 
-Noen av ideene kommer fra [meshcore-bot](https://github.com/agessaman/meshcore-bot) og [mesh-ai-bot](https://github.com/idoroseman/mesh-ai-bot). Koden er skrevet på nytt, og er ikke offentlig foreløpig.
+Flere av ideene, som `!regn`, `!fly`, `!hf`, `!prefiks`, `!solcelle` og `følg`, kommer fra [meshcore-bot](https://github.com/agessaman/meshcore-bot), og noen fra [mesh-ai-bot](https://github.com/idoroseman/mesh-ai-bot). Koden er skrevet på nytt, og er ikke offentlig foreløpig.

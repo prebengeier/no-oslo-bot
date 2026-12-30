@@ -17,14 +17,14 @@ I dag: klart fram til kvelden, deretter snø. -6 til -1°, 1,3 mm.
 - **Svarer når du spør.** I `#bot` starter du med `!` eller `@no-oslo-bot`. På direkte melding skriver du helt vanlig.
 - **Kort i kanalen, resten privat.** Kanalen får én melding med det viktigste. Detaljene kommer til deg.
 - **Forstår vanlig norsk.** Du trenger ikke kunne kommandoene, og skrivefeil går ofte bra.
-- **Bygger på åpne kilder.** Svarene hentes fra MET, NVE, Entur, Kartverket, NRK, OsloFjordMesh og meshlink.no. En språkmodell skriver aldri svaret.
+- **Bygger på åpne kilder.** Svarene hentes fra MET, NVE, Entur, Kartverket, NRK, OsloFjordMesh, meshlink.no og [flere](kilder.md). En språkmodell skriver aldri svaret.
 
 ## Hvor vil du begynne?
 
 | Side | Innhold |
 |---|---|
 | [Kom i gang](kom-i-gang.md) | Still ditt første spørsmål, i kanalen eller privat |
-| [Eksempler](eksempler.md) | 50 spørsmål du kan stille, sortert etter situasjon |
+| [Eksempler](eksempler.md) | 55 spørsmål du kan stille, sortert etter situasjon |
 | [Kommandoer](kommandoer/index.md) | Alt boten kan, med eksempler |
 | [Når boten svarer](regler.md) | Reglene for når den får sende, og når den tier |
 | [Personvern](personvern.md) | Hva som lagres, og hvordan du slår den av |

@@ -43,10 +43,19 @@ Hver node omtales høyst én gang i måneden i kanalen, og det sendes høyst tre
 
 ## Dagens tips
 
-Kl. 12 kan boten sende ett tips i `#bot` om hva den kan hjelpe med, med lenke hit. Det er det eneste den sender uten at noen har skrevet noe først.
+Kl. 12 kan boten sende ett tips i `#bot` om hva den kan hjelpe med, med lenke hit. Det er det eneste den skriver i en kanal uten at noen har skrevet noe først.
 
 - Tipset hoppes over når boten har svart i kanalen de siste to timene.
 - Det sendes ikke etter kl. 12.10, og aldri mer enn én gang om dagen.
+
+## Annet den sender av seg selv
+
+- **Advert:** Én gang i døgnet, så nye folk kan få private svar.
+- **Varsel om repeatere:** Bare privat til dem som selv har skrevet [`følg`](kommandoer/din-node.md#folg).
+
+## Tidspunkter
+
+Boten venter noen sekunder før den svarer, så svaret ikke kolliderer med spørsmålet på lufta. Hører ingen lyttere svaret, sendes det én gang til etter rundt 20 sekunder. Private svar kommer etter meldingen i kanalen.
 
 ## Det andre boter svarer på
 
