@@ -25,9 +25,14 @@ Snøskred vurderes ikke overalt. Står det ikke blant det som er sjekket, har NV
 ## Tilfluktsrom { #tilfluktsrom }
 
 ```text title="!tilfluktsrom Moss"
-[bot] Tilfluktsrom nær Moss (DSB 2019):
+[bot] 🛡 Tilfluktsrom nær Moss:
 0,2 km Blinken/ Jeløgata 3, 1000 pl.
-0,7 km Parkeringshus Piasenteret/…, 450 pl.
+59.4338,10.6548
 ```
 
-De nærmeste offentlige tilfluktsrommene med avstand og antall plasser. Listen er fra DSB og ligger lagret hos boten.
+Det nærmeste offentlige tilfluktsrommet kommer i kanalen, og flere på direkte melding. Tallene er koordinater. MeshCore-appen gjør dem om til en lenke fra versjon 1.45, så du kan trykke på dem og se stedet på kartet.
+
+**Virker uten internett.** Både tilfluktsrommene og stedsnavnene til bosteder i hele landet ligger lagret hos boten. Den trenger fortsatt strøm der den står, og at nettet av repeatere virker.
+
+!!! warning "Listen er fra 2019"
+    Den kommer fra DSB og kan være utdatert. Finn ut hvor du skal før du trenger det.

@@ -36,7 +36,7 @@ Legg til kommunen, som `!vær Nes, Ringsaker`. Kommunen boten valgte, står i pa
 
 ## Virker den ved strømbrudd?
 
-Bare så lenge boten selv har strøm og internett. Regn ikke med den i en krise. MeshCore-nettet kan fortsatt virke mellom noder med batteri.
+Bare så lenge boten selv har strøm. Uten internett virker [`!tilfluktsrom`](kommandoer/fare.md#tilfluktsrom), men ikke vær, reise, nyheter eller farevarsler. Regn ikke med den i en krise. MeshCore-nettet kan fortsatt virke mellom noder med batteri.
 
 ## Er det en KI som svarer?
 

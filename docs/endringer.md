@@ -2,6 +2,7 @@
 
 ## 30. desember 2026
 
+- [`!tilfluktsrom`](kommandoer/fare.md#tilfluktsrom) viser koordinater du kan trykke på i MeshCore-appen, og virker uten internett. Forslag fra en bruker i `#bot`.
 - Skriv `@no-oslo-bot ping`, `sti` eller `status`, så får du [svaret i kanalen](kommandoer/andre-boter.md#navn-forst).
 - Mer i hvert svar i kanalen: `!vær` viser hvor kaldt det føles og morgendagen, `!fare` hva det ikke er varsel om, `!regn` når neste nedbør kommer, og `!luft` når lufta er renest. Tillegg tas med når det er plass.
 - Spørsmål om [dekning](kommandoer/nettet.md#dekning) får en lenke til dekningskartet privat, åpnet på stedet du nevner eller der du er. Boten forstår flere måter å spørre på.
