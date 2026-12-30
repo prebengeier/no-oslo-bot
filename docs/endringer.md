@@ -2,6 +2,7 @@
 
 ## 30. desember 2026
 
+- Mer utfyllende private svar på `!ping`, `!sti`, `!status` og annet andre boter svarer på, med sjekk av noden din.
 - Nytt, inspirert av meshcore-bot: `!regn`, `!fly`, `!hf`, `!prefiks`, `!solcelle` og `følg` for varsel om repeatere.
 - Svarene kommer raskere og kolliderer sjeldnere med spørsmålet på lufta.
 - `!rekord` heter nå `!lengst`, fordi en annen bot har `!rekord`.
