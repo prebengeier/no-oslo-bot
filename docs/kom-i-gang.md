@@ -27,7 +27,7 @@ Private svar krever at nodene kjenner hverandre:
 
 1. Send et **flood advert** fra noden din.
 2. Vent til `no-oslo-bot` dukker opp blant kontaktene dine.
-    Boten sender et advert hver time, så det kan ta litt tid.
+    Boten sender et advert hver sjette time, så det kan ta litt tid.
 3. Send `hjelp` til den. Får du svar, er alt klart.
 
 ## Prøv dette først

@@ -59,7 +59,7 @@ Kl. 12 kan boten sende ett tips i `#bot` om hva den kan hjelpe med, med lenke hi
 
 ## Annet den sender av seg selv
 
-- **Advert:** Hver time, så nye folk kan få private svar.
+- **Advert:** Hver sjette time, så nye folk kan få private svar.
 - **Varsel om repeatere:** Bare privat til dem som selv har skrevet [`følg`](kommandoer/din-node.md#folg).
 
 ## Tidspunkter
