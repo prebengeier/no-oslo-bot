@@ -1,6 +1,6 @@
 # Andre boters kommandoer
 
-Flere boter lytter i `#bot`. Kommandoer som `!ping` og `!sti` hører til dem, og de svarer i kanalen. no-oslo-bot skriver **ikke** i kanalen på disse, men sender deg et mer utfyllende svar på direkte melding.
+Flere boter lytter i `#bot`. Kommandoer som `!ping` og `!sti` hører til dem, og de svarer i kanalen. no-oslo-bot skriver **ikke** i kanalen på disse med mindre du [skriver navnet først](#navn-forst), men sender deg et mer utfyllende svar på direkte melding.
 
 ## Slik virker det
 
@@ -8,7 +8,19 @@ Flere boter lytter i `#bot`. Kommandoer som `!ping` og `!sti` hører til dem, og
 2. De andre botene svarer i kanalen.
 3. Etter omtrent et kvart minutt får du inntil tre private meldinger fra no-oslo-bot, med det viktigste først.
 
-Vil du ha veien i kanalen i stedet, skriv `!spor`. Vil du ha rekkevidden, skriv `!rekkevidde`.
+## Svar i kanalen { #navn-forst }
+
+Skriv navnet først, så får du hovedsvaret i `#bot`, og resten privat. Det virker også når noden din ikke kjenner boten.
+
+```text title="@no-oslo-bot ping"
+[bot] 🏓 Pong, Eksempel! 2 hopp til meg, SNR 7 dB
+📏 Nådde 56 repeatere, maks 89 km
+Via Eksempel A > Eksempel B
+```
+
+Det samme gjelder `@no-oslo-bot sti`, `status`, `radio`, `tid` og de andre. `!meg` og `!whoami` svares alltid privat.
+
+`!spor` og `!rekkevidde` er botens egne kommandoer, og gir svar i kanalen uten navnet.
 
 ## Eksempel: !ping
 

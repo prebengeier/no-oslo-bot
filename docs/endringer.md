@@ -2,6 +2,8 @@
 
 ## 30. desember 2026
 
+- Skriv `@no-oslo-bot ping`, `sti` eller `status`, så får du [svaret i kanalen](kommandoer/andre-boter.md#navn-forst).
+- Mer i hvert svar i kanalen: `!vær` viser hvor kaldt det føles og morgendagen, `!fare` hva det ikke er varsel om, `!regn` når neste nedbør kommer, og `!luft` når lufta er renest. Tillegg tas med når det er plass.
 - Spørsmål om [dekning](kommandoer/nettet.md#dekning) får en lenke til dekningskartet privat, åpnet på stedet du nevner eller der du er. Boten forstår flere måter å spørre på.
 - Sier fra privat når du skriver i `#bot` med et [scope som ikke passer](meshcore.md#feil-scope) stedet, med lenke til riktig oppsett.
 - `!scope` anbefaler hvilket scope du bør bruke der du er, forklarer hvordan du endrer det, forstår postnummer og sammenligner to scope.

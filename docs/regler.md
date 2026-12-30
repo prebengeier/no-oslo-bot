@@ -68,7 +68,7 @@ Boten venter rundt fem sekunder før den svarer, så svaret ikke kolliderer med 
 
 ## Det andre boter svarer på
 
-På [`!ping`, `!sti` og lignende](kommandoer/andre-boter.md) skriver boten aldri i kanalen. Den svarer privat, når alt dette er oppfylt:
+På [`!ping`, `!sti` og lignende](kommandoer/andre-boter.md) skriver boten ikke i kanalen, med mindre du [skriver `@no-oslo-bot` først](kommandoer/andre-boter.md#navn-forst). Ellers svarer den privat, når alt dette er oppfylt:
 
 1. Boten kjenner noden din, og bare én node har navnet ditt.
 2. Du har ikke skrevet `stopp`.
