@@ -2,6 +2,7 @@
 
 ## 30. desember 2026
 
+- Forklarer hvorfor [få meldinger når Sverige](meshcore.md#sverige).
 - Boten heter nå **🤖 no-oslo-bot** i kanalene. Du kan fortsatt skrive `@no-oslo-bot`.
 - Boten har fått sitt eget bilde.
 - Svarer privat på [spørsmål i `Public`](regler.md#public) om MeshCore-nettet. Skriver aldri i kanalen der.

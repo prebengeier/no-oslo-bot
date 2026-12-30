@@ -125,6 +125,20 @@ Etter noen minutter skal noden stå i [listen over observere](https://corescope.
 
 Da trenger du ikke MQTT. Noder og meldinger kommer på CoreScope av seg selv når en observer hører dem. Send et **flood advert**. Noden vises på kartet bare hvis den deler posisjon.
 
+## Hvorfor når få meldinger Sverige? { #sverige }
+
+Broen er tynn. Svenske meldinger kommer hit nesten bare via repeateren SE1427-HunneboRpt i Hunnebostrand, over ledd på 76 til 126 km.
+
+| Målt 30. desember 2026 i `Public` og `#test` | |
+|---|---|
+| Norske meldinger | 717 |
+| Hørt av en lytter i Sverige | 10 |
+| Lyttere i Sverige med kjent posisjon | 3 |
+
+- **Norske meldinger når kysten.** Folk i Hunnebostrand melder at de ser mange av dem. Om de går videre til Göteborg, vet vi ikke, for det er få lyttere der. «Ikke sett» betyr derfor ikke «ikke fram».
+- **Send uten scope.** Svenske repeatere har trolig ikke `no` eller `no-ost`, så slike meldinger stopper der. I målingen krysset ingen meldinger med scope.
+- **Lange ledd er ustabile.** De kan virke bedre den ene veien enn den andre, og varierer med været.
+
 ## Path hash { #path-hash }
 
 Hver repeater legger igjen starten på nøkkelen sin i meldingen. Med 1 byte deler mange repeatere samme verdi, og ruten kan ikke leses sikkert. Velg **2 byte** under *Default path hash size*.
