@@ -7,7 +7,7 @@
 ```text title="Svar"
 [bot] 📶 Videresendt av 30 repeatere
 📏 Maks 108 km: NO-0001 Eksempel
-Direkte: NO-0000 Eksempel +3
+👂 4 hørte deg direkte: Eksempel A, Eksempel B
 ```
 
 På direkte melding kan du spørre «Hva er rekkevidden min?» eller «Hvem hører meg?». Da får du hvor langt den siste meldingen din i de åpne kanalene nådde. Deler du posisjonen, måles alt derfra:

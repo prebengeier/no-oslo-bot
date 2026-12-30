@@ -47,6 +47,7 @@ Skriv `!hjelp` og et av ordene for å få eksempler:
 
 ## Gode triks
 
+- **Se etter 💡.** Er det plass, slutter svaret med et forslag til noe annet du kan spørre om.
 - **Bare stedsnavnet:** `!tønsberg` gir «Mente du !vær Tønsberg?» på direkte melding.
 - **Flere steder med samme navn:** Legg til kommunen, som `!vær Nes, Ringsaker`.
 - **Dager:** `i morgen`, `i overmorgen`, `i helgen` og ukedager virker for `!vær` og `!timevarsel`.

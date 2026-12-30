@@ -2,6 +2,8 @@
 
 ## 30. desember 2026
 
+- `!dekning` viser hvor mange som hørte deg direkte, og hvem.
+- Svarene slutter med 💡 og et forslag til neste spørsmål når det er plass. Det blir ingen ekstra meldinger.
 - Forklarer hvorfor [få meldinger når Sverige](meshcore.md#sverige).
 - Boten heter nå **🤖 no-oslo-bot** i kanalene. Du kan fortsatt skrive `@no-oslo-bot`.
 - Boten har fått sitt eget bilde.
