@@ -24,6 +24,8 @@ På direkte melding kan du spørre «Hva er rekkevidden min?» eller «Hvem hør
 | Stabilt | Den fjerneste som tar imot minst halvparten av meldingene **rett fra deg** |
 | Lengst direkte | Den fjerneste som har tatt imot noe rett fra deg det siste døgnet |
 
+Privat får du også en lenke til dekningskartet, åpnet der du er.
+
 Deler du ikke posisjonen, måles maks fra den nærmeste repeateren som hørte deg direkte.
 
 ## Spor { #spor }

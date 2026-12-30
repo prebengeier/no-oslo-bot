@@ -143,6 +143,8 @@ Skriver du `!ping` i `#bot`, får du også privat beskjed om [feil i oppsettet](
 | Er Røverkollen et godt sted for en repeater? | `!høyde Røverkollen` |
 | Når radioen fra Grefsenkollen til Nesoddtangen? | `!sikt Grefsenkollen til Nesoddtangen` |
 | Har dere dekning i Sandvika? | `!dekning Sandvika` |
+| Er det dekning her? | `!dekning her` |
+| Dekningskart for Trysil | `!dekning Trysil` |
 | Hvilke repeatere er nær Moss? | `!repeater Moss` |
 | Hvor mye strøm gir et solcellepanel på Hamar? | `!solcelle Hamar` |
 | Hvilke prefikser er ledige? | `!prefiks` |

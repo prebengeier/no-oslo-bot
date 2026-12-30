@@ -12,7 +12,16 @@ Nærmest: NO-0000 Eksempel, 0,8 km
 Test der: !dekning i #bot
 ```
 
-Dette er avstand til repeatere, ikke en måling av signalet. Den sikreste testen er å skrive `!dekning` i `#bot` når du er på stedet.
+På direkte melding får du også de nærmeste repeaterne og en lenke til dekningskartet hos [meshlink.no](https://meshlink.no/kart/?vis=dekning), åpnet på stedet:
+
+```text title="Privat"
+[bot] 🗺 Dekningskart for Moss:
+https://meshlink.no/kart/?vis=dekning#@59.4340,10.6577,11
+```
+
+Nevner du ikke noe sted, som i «Er det dekning her?», åpnes kartet der noden din er. Da kommer lenken bare privat. Kjenner ikke boten posisjonen din, får du kartet over hele landet. Du får det samme når du spør om dekning i `#oslo` og `#ostlandet`, med spørsmålstegn.
+
+Kartet er beregnet ut fra terreng. Tallene i meldingen er avstand til repeatere. Ingen av delene er en måling av signalet. Den sikreste testen er å skrive `!dekning` i `#bot` når du er på stedet.
 
 ## Nye repeatere { #nye }
 

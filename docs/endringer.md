@@ -2,6 +2,7 @@
 
 ## 30. desember 2026
 
+- Spørsmål om [dekning](kommandoer/nettet.md#dekning) får en lenke til dekningskartet privat, åpnet på stedet du nevner eller der du er. Boten forstår flere måter å spørre på.
 - Sier fra privat når du skriver i `#bot` med et [scope som ikke passer](meshcore.md#feil-scope) stedet, med lenke til riktig oppsett.
 - `!scope` anbefaler hvilket scope du bør bruke der du er, forklarer hvordan du endrer det, forstår postnummer og sammenligner to scope.
 - [Andre boters kommandoer](kommandoer/andre-boter.md): mer utfyllende private svar på `!ping`, `!sti`, `!status`, `!meg` og flere, med sjekk av noden din.

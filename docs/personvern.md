@@ -20,7 +20,8 @@ Alt lagres på maskinen boten kjører på.
 
 ## Posisjon { #posisjon }
 
-- Boten bruker posisjonen din når du skriver `her`, eller spør privat uten å nevne et sted.
+- Boten bruker posisjonen din når du skriver `her`, eller spør privat uten å nevne et sted. Det gjelder også når du spør om dekningen der du er i `#oslo` eller `#ostlandet`.
+- Spør du om dekning, kan du få en kartlenke som inneholder posisjonen din. Den sendes bare til deg.
 - Deler noden din posisjon, brukes den. Ellers kan boten anslå området grovt ut fra hvilke repeatere som hørte meldingene dine i de åpne kanalene.
 - Skriver du i `#bot` med et [scope som ikke passer stedet](regler.md#feil-scope), sammenligner boten det med posisjonen noden din deler. Du får beskjed privat, med en lenke som inneholder posisjonen din.
 - Svaret går bare privat, og du får beskjed når den delte posisjonen er brukt.
