@@ -24,6 +24,7 @@ I dag: klart fram til kvelden, deretter snø. -6 til -1°, 1,3 mm.
 | Side | Innhold |
 |---|---|
 | [Kom i gang](kom-i-gang.md) | Still ditt første spørsmål, i kanalen eller privat |
+| [Eksempler](eksempler.md) | 50 spørsmål du kan stille, sortert etter situasjon |
 | [Kommandoer](kommandoer/index.md) | Alt boten kan, med eksempler |
 | [Når boten svarer](regler.md) | Reglene for når den får sende, og når den tier |
 | [Personvern](personvern.md) | Hva som lagres, og hvordan du slår den av |

@@ -9,7 +9,7 @@ Dokumentasjon for **no-oslo-bot**, en svarbot på MeshCore-nettet rundt Oslo. Sp
 | Kanalen `#bot` | `!vær Hamar` eller `@no-oslo-bot blir det regn i Moss?` |
 | Direkte melding | Skriv helt vanlig: `Når går bussen fra Sinsen?` |
 
-Skriv `!hjelp` i `#bot` for å komme i gang.
+Skriv `!hjelp` i `#bot` for å komme i gang, eller se [eksemplene](https://prebengeier.github.io/no-oslo-bot/eksempler/).
 
 Dette repoet inneholder dokumentasjonen, ikke koden. Feil, ønsker og spørsmål er velkomne som [issues](https://github.com/prebengeier/no-oslo-bot/issues).
 

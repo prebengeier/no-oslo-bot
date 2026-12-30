@@ -6,10 +6,18 @@
 !vær Hamar
 !vær Hamar i morgen
 !vær Hamar lørdag
+!vær Hamar i helgen
 !vær Nes, Ringsaker
 ```
 
 Du får temperatur og vind nå, og en kort beskrivelse av resten av dagen. Etter kl. 18 får du været i morgen i stedet for resten av dagen. Varselet rekker omtrent ni dager fram, og gjelder steder i Norge.
+
+«I helgen» gir været for lørdag.
+
+```text title="!vær Bergen i morgen"
+[bot] Bergen tor 31.12 ☁
+Skyet hele dagen. 2 til 4°, tørt, vind 4 m/s.
+```
 
 Privat: «Trenger jeg paraply?», «Blir det snø på Hamar i morgen?», «Hvor kaldt er det i Tromsø?»
 

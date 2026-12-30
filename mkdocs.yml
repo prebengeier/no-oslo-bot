@@ -54,6 +54,7 @@ markdown_extensions:
 nav:
   - Hjem: index.md
   - Kom i gang: kom-i-gang.md
+  - Eksempler: eksempler.md
   - Kommandoer:
       - kommandoer/index.md
       - Vær og himmel: kommandoer/vaer.md

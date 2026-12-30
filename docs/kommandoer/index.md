@@ -1,6 +1,6 @@
 # Kommandoer
 
-I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem uten, eller spørre med vanlige ord.
+I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem uten, eller spørre med vanlige ord. Se [Eksempler](../eksempler.md) for spørsmål i vanlig språk.
 
 ## Alle kommandoene
 
@@ -41,7 +41,7 @@ Skriv `!hjelp` og et av ordene for å få eksempler:
 
 - **Bare stedsnavnet:** `!tønsberg` gir «Mente du !vær Tønsberg?».
 - **Flere steder med samme navn:** Legg til kommunen, som `!vær Nes, Ringsaker`.
-- **Dager:** `i morgen`, `i overmorgen` og ukedager virker for `!vær` og `!timevarsel`.
+- **Dager:** `i morgen`, `i overmorgen`, `i helgen` og ukedager virker for `!vær` og `!timevarsel`.
 - **Uten sted** gjelder mange av svarene Oslo. Deler du posisjonen, får du svaret for der du er på direkte melding.
 
 ## Det andre boter svarer på { #andre-boter }

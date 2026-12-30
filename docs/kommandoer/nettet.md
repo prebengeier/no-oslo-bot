@@ -36,6 +36,15 @@ Tallet er hvor mange flere mennesker som får dekning ute, beregnet ut fra terre
 Antenner 3 m, uten trær og hus
 ```
 
+Er det ikke sikt, står det hvor mye som mangler, og privat hvor mye du må løfte antennene:
+
+```text title="!sikt Røverkollen til Sinsen, privat"
+[bot] Røverkollen 401 moh
+Sinsen 101 moh
+Trangest 4,5 km ut, trenger 16 m klaring
+Løft begge antennene 75 m
+```
+
 Beregningen tar med terreng, jordkrumning og 60 % av første Fresnel-sone. Trær og bygninger er ikke med, og avstanden kan være opptil 200 km.
 
 ## Høyde { #hoyde }

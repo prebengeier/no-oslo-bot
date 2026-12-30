@@ -38,6 +38,8 @@ Private svar krever at nodene kjenner hverandre:
 | `!feil` | Om nettet virker nå, og en sjekk av noden din |
 | `!vær Hamar` | Været nå og resten av dagen |
 
+Flere ideer finner du under [Eksempler](eksempler.md).
+
 ## Bruk stedet der du er
 
 Deler noden din posisjon, kan du skrive `her` i stedet for et stedsnavn, eller la være å nevne noe sted når du spør privat:
