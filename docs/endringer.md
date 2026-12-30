@@ -9,6 +9,7 @@
 - Tall fra meshlink.no om dekning, regioner, lufttid og vekst.
 - Ett tips om dagen i `#bot`.
 - Rettet: Finse, Trysil, Galdhøpiggen og flere andre navn ga feil sted, også for `!fare`.
+- `!rekkevidde` viser hvor mange km den siste meldingen nådde på det meste, også privat.
 - Forstår «i helgen» og steder som Aker brygge i vanlige setninger.
 - Denne dokumentasjonen, og `!om` som viser vei hit.
 

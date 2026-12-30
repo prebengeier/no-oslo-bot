@@ -2,15 +2,29 @@
 
 ## Rekkevidde { #rekkevidde }
 
-`!rekkevidde` eller `!dekning` i `#bot` viser hvilke repeatere som hørte akkurat den meldingen:
+`!rekkevidde` eller `!dekning` i `#bot` viser hvor langt akkurat den meldingen nådde, og hvem som hørte den:
 
 ```text title="Svar"
-[bot] 📶 Videresendt av 51 repeatere
-Direkte: NO-0000 Eksempel +4
-Lengst: NO-0001 Eksempel, 107 km
+[bot] 📶 Videresendt av 30 repeatere
+📏 Maks 108 km: NO-0001 Eksempel
+Direkte: NO-0000 Eksempel +3
 ```
 
-På direkte melding kan du spørre «Hva er rekkevidden min?» eller «Hvem hører meg?». Da ser boten på de siste meldingene dine i de åpne kanalene. Deler du posisjonen, får du avstander i kilometer.
+På direkte melding kan du spørre «Hva er rekkevidden min?» eller «Hvem hører meg?». Da får du hvor langt den siste meldingen din i de åpne kanalene nådde. Deler du posisjonen, måles alt derfra:
+
+```text title="Hva er rekkevidden min? (privat)"
+[bot] 📏 Siste melding: maks 91 km, Eksempel A
+🟢 Stabilt: 8,5 km, Eksempel B
+🔴 Lengst direkte: 12,1 km, Eksempel C
+```
+
+| Tall | Betydning |
+|---|---|
+| Maks | Repeateren lengst unna som sendte den siste meldingen videre, med hjelp fra de andre |
+| Stabilt | Den fjerneste som tar imot minst halvparten av meldingene **rett fra deg** |
+| Lengst direkte | Den fjerneste som har tatt imot noe rett fra deg det siste døgnet |
+
+Deler du ikke posisjonen, måles maks fra den nærmeste repeateren som hørte deg direkte.
 
 ## Spor { #spor }
 
