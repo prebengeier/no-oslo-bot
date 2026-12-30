@@ -79,6 +79,52 @@ Så kommer en lenke til MeshNO som er stilt inn på posisjonen din, med kanalene
 
 `eu` og `europe` er to ulike scope. Begge ble sendt videre av 80 repeatere den siste uken i 2026, men MeshNO bruker `europe`.
 
+## Del det noden hører { #observer }
+
+[CoreScope](https://corescope.eth0.no/) hos OsloFjordMesh viser hvor meldinger går. Tallene kommer fra frivillige med en **observer**: en node med internett som sender alt den hører videre. Skriv `!observer` i `#bot`, eller spør «Hvordan deler jeg data med CoreScope?».
+
+| Innstilling | Verdi |
+|---|---|
+| MQTT-megler | `meshqtt.eth0.no` |
+| Port | `1883` |
+| Transport | TCP, uten TLS |
+| Innlogging | Ingen |
+| IATA | Flyplasskoden nærmest deg, for eksempel `OSL`, `TRF`, `SVG`, `BGO` eller `TRD` |
+
+*Megleren står på forsiden til CoreScope. Sjekket 30. desember 2026.*
+
+### Med RemoteTerm
+
+1. Åpne **Settings** og velg **MQTT & Automation**.
+2. Legg til **Community MQTT/meshcoretomqtt**.
+3. Sett **Broker Host** til `meshqtt.eth0.no` og **Broker Port** til `1883`.
+4. Sett **Transport** til `TCP`, slå av TLS, og sett **Authentication** til `None`.
+5. Fyll inn **Region Code (IATA)**. La **Packet Topic Template** stå som den er.
+
+### Med observer-fastvare
+
+For noder med wifi, som Heltec V3 og V4. Fastvaren gjør noden til en repeater eller et rom, ikke en vanlig node for appen. Legg inn fastvaren fra [MeshCore Observer](https://observer.gessaman.com/), og skriv dette i konsollen:
+
+```text
+set wifi.ssid NettverketDitt
+set wifi.pwd PassordetDitt
+set mqtt.iata OSL
+set mqtt3.preset custom
+set mqtt3.server meshqtt.eth0.no
+set mqtt3.port 1883
+```
+
+### Sjekk at det virker
+
+Etter noen minutter skal noden stå i [listen over observere](https://corescope.eth0.no/#/observers).
+
+!!! note "Dette blir synlig for alle"
+    Navnet på noden, det den hører, og posisjonen hvis noden deler den. Data sendes uten kryptering til megleren. Private meldinger er fortsatt kryptert.
+
+### Få din egen node på kartet { #paa-kartet }
+
+Da trenger du ikke MQTT. Noder og meldinger kommer på CoreScope av seg selv når en observer hører dem. Send et **flood advert**. Noden vises på kartet bare hvis den deler posisjon.
+
 ## Path hash { #path-hash }
 
 Hver repeater legger igjen starten på nøkkelen sin i meldingen. Med 1 byte deler mange repeatere samme verdi, og ruten kan ikke leses sikkert. Velg **2 byte** under *Default path hash size*.

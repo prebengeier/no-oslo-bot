@@ -34,6 +34,7 @@ I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem u
 | `!høyde Røverkollen` | Høyde og sikt til repeatere | [Nettet](nettet.md#hoyde) |
 | `!nett`, `!puls`, `!lengst`, `!helse` | Tall om nettet | [Nettet](nettet.md#statistikk) |
 | `!scope Larvik` | Hvilket scope du bør bruke, og hvordan du endrer det | [MeshCore](../meshcore.md#scope) |
+| `!observer` | Del det noden hører med CoreScope | [MeshCore](../meshcore.md#observer) |
 | `!kanaler`, `!oppsett` | Kanaler og radioinnstillinger | [Nettet](nettet.md#oppsett) |
 | `!hjelp`, `!hjelp reise` | Oversikt, eller eksempler på et tema | |
 | `!om` | Lenke til denne dokumentasjonen. Du kan også spørre «hvem har laget deg?» | [Slik virker den](../slik-virker-den.md#hvem) |
@@ -42,7 +43,7 @@ I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem u
 
 Skriv `!hjelp` og et av ordene for å få eksempler:
 
-`vær` `himmel` `luft` `avgang` `reise` `fare` `tilfluktsrom` `nyheter` `mesh` `rekkevidde` `spor` `feil` `statistikk` `repeater` `utvid` `terreng` `scope` `kanaler` `oppsett` `boten`
+`vær` `himmel` `luft` `avgang` `reise` `fare` `tilfluktsrom` `nyheter` `mesh` `rekkevidde` `spor` `feil` `statistikk` `repeater` `utvid` `terreng` `scope` `observer` `kanaler` `oppsett` `boten`
 
 ## Gode triks
 

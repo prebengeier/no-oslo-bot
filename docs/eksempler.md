@@ -188,6 +188,7 @@ Kl. 00 til 24, travlest 22-24
 | Skal jeg bruke eu eller europe? | `!scope eu europe` |
 | Hvordan virker scope? | `!scope forklar` |
 | Hvilke kanaler finnes? | `!kanaler` |
+| Hvordan deler jeg data med CoreScope? | `!observer` |
 | Hva kan du hjelpe med? | `!hjelp` |
 
 ## Om boten selv

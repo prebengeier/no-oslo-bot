@@ -2,6 +2,7 @@
 
 ## 30. desember 2026
 
+- Ny kommando `!observer`: hvordan du [deler det noden hører](meshcore.md#observer) med CoreScope, og får din egen node på kartet.
 - [`!tilfluktsrom`](kommandoer/fare.md#tilfluktsrom) viser koordinater du kan trykke på i MeshCore-appen, og virker uten internett. Forslag fra en bruker i `#bot`.
 - Skriv `@no-oslo-bot ping`, `sti` eller `status`, så får du [svaret i kanalen](kommandoer/andre-boter.md#navn-forst).
 - Mer i hvert svar i kanalen: `!vær` viser hvor kaldt det føles og morgendagen, `!fare` hva det ikke er varsel om, `!regn` når neste nedbør kommer, og `!luft` når lufta er renest. Tillegg tas med når det er plass.
