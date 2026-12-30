@@ -2,6 +2,8 @@
 
 ## 30. desember 2026
 
+- `!node` viser også høyden, når repeateren først ble hørt, plassen i trafikk, om klokka er feil, og signalet mellom naboene.
+- `!repeater` tar også navnet på en repeater: `!repeater NO-1234 Eksempel`.
 - Skriver du `!help` i `#bot`, får du også en kort oversikt [privat](kommandoer/andre-boter.md).
 - `!dekning` og `!spor` svarer raskere: boten venter 10 og 8 sekunder på målingene, mot 20 og 12 før.
 - Spør du om en node, får du også tips om `!repeater` for de nærmeste.
