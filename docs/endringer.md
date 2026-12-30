@@ -2,6 +2,8 @@
 
 ## 30. desember 2026
 
+- `!dekning` og `!spor` svarer raskere: boten venter 10 og 8 sekunder på målingene, mot 20 og 12 før.
+- Spør du om en node, får du også tips om `!repeater` for de nærmeste.
 - [Råd om å sette opp repeater](repeater.md): utstyr og pris, batteri i kulda, plassering og kanaler. Temaene kom fra spørsmål i kanalene.
 - Lagrer [spørsmål fra kanalene uten navn](personvern.md#laering) i 30 dager, for å lære hva den bør kunne svare på.
 - `!dekning` viser [naboene dine](kommandoer/din-node.md#rekkevidde) det siste døgnet, med signal der det er målt.

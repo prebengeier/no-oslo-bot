@@ -75,7 +75,7 @@ Mandager kl. 12 kan boten sende ett tips i `#bot` om hva den kan hjelpe med, med
 
 ## Tidspunkter
 
-Boten venter rundt fem sekunder før den svarer, så svaret ikke kolliderer med spørsmålet på lufta. Hører ingen lyttere svaret, sendes det én gang til etter rundt 20 sekunder. Private svar kommer etter meldingen i kanalen.
+Boten venter rundt fem sekunder før den svarer, så svaret ikke kolliderer med spørsmålet på lufta. `!dekning` og `!spor` venter 8–10 sekunder, så lytterne rekker å melde fra. Hører ingen lyttere svaret, sendes det én gang til etter rundt 20 sekunder. Private svar kommer etter meldingen i kanalen.
 
 ## Det andre boter svarer på
 
