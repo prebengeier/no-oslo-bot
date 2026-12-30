@@ -9,7 +9,7 @@
 - Tall fra meshlink.no om dekning, regioner, lufttid og vekst.
 - Ett tips om dagen i `#bot`.
 - Rettet: Finse, Trysil, Galdhøpiggen og flere andre navn ga feil sted, også for `!fare`.
-- Denne dokumentasjonen.
+- Denne dokumentasjonen, og `!om` som viser vei hit.
 
 ## 29. desember 2026
 

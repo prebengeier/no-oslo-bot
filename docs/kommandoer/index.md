@@ -29,6 +29,7 @@ I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem u
 | `!nett`, `!puls`, `!rekord`, `!helse` | Tall om nettet | [Nettet](nettet.md#statistikk) |
 | `!scope`, `!kanaler`, `!oppsett` | Oppsett og kanaler | [Nettet](nettet.md#oppsett) |
 | `!hjelp`, `!hjelp reise` | Oversikt, eller eksempler på et tema | |
+| `!om` | Lenke til denne dokumentasjonen. Du kan også spørre «hvem har laget deg?» | [Slik virker den](../slik-virker-den.md#hvem) |
 
 ## Hjelp på et tema
 
