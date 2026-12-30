@@ -48,6 +48,7 @@ Eksempel C
 
 | Kommando | Privat svar |
 |---|---|
+| `!help`, `!help reise` | Kort om hva no-oslo-bot kan, eller eksempler på ett tema |
 | `!ping` | Hopp og signal til boten, hvor langt du nådde, hvem som hørte deg direkte, og en sjekk av noden din |
 | `!sti`, `!path`, `!zoom`, `!rute`, `!test` | Veien med navn, rekkevidde og kart, og hvem som hørte deg direkte |
 | `!naboar`, `!naboer`, `!mt` | Alle som hørte deg direkte, og de lengst unna |
