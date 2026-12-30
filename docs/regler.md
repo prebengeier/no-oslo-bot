@@ -43,7 +43,7 @@ Hver node omtales høyst én gang i måneden i kanalen, og det sendes høyst tre
 
 ## Dagens tips
 
-Kl. 12 kan boten sende ett tips i `#bot` om hva den kan hjelpe med. Det er det eneste den sender uten at noen har skrevet noe først.
+Kl. 12 kan boten sende ett tips i `#bot` om hva den kan hjelpe med, med lenke hit. Det er det eneste den sender uten at noen har skrevet noe først.
 
 - Tipset hoppes over når boten har svart i kanalen de siste to timene.
 - Det sendes ikke etter kl. 12.10, og aldri mer enn én gang om dagen.
