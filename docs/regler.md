@@ -50,12 +50,12 @@ Skriver du i `#bot` med et scope som ikke passer stedet, sier boten fra [på dir
 - Du får beskjed høyst én gang i måneden om samme scope. Boten sender høyst ti slike i døgnet til sammen.
 - Sender du uten scope, eller med et scope boten ikke kjenner, sier den ingenting.
 
-## Dagens tips
+## Ukens tips
 
-Kl. 12 kan boten sende ett tips i `#bot` om hva den kan hjelpe med, med lenke hit. Det er det eneste den skriver i en kanal uten at noen har skrevet noe først.
+Mandager kl. 12 kan boten sende ett tips i `#bot` om hva den kan hjelpe med, med lenke hit. Det er det eneste den skriver i en kanal uten at noen har skrevet noe først.
 
 - Tipset hoppes over når boten har svart i kanalen de siste to timene.
-- Det sendes ikke etter kl. 12.10, og aldri mer enn én gang om dagen.
+- Det sendes ikke etter kl. 12.10, og aldri mer enn én gang i uken.
 
 ## Annet den sender av seg selv
 
@@ -86,7 +86,7 @@ Svaret kommer omtrent 16 sekunder etter spørsmålet, så de andre botene får s
 | Samme spørsmål i kanalen | Hvert femte minutt, hvert minutt for reise, avganger og rekkevidde |
 | Pause mellom to svar i kanalen | Minst 10 sekunder |
 | Private meldinger per spørsmål | Normalt høyst 4, og 3 for andre boters kommandoer |
-| Forslag av typen «Mente du …?» | 15 i døgnet |
+| Forslag av typen «Mente du …?» | 15 i døgnet, bare privat |
 
 Har noen andre nettopp fått det samme svaret i kanalen, får du det privat i stedet.
 

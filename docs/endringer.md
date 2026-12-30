@@ -16,7 +16,8 @@
 - Ny kommando `!feil` med nettstatus, sjekk av egen node og oppskrifter.
 - Sjekk av nye noder folk forteller om i `#oslo` og `#ostlandet`.
 - Tall fra meshlink.no om dekning, regioner, lufttid og vekst.
-- Ett tips om dagen i `#bot`.
+- Ett tips i uken i `#bot`, mandager kl. 12.
+- «Mente du …?» sendes bare på direkte melding, ikke i `#bot`.
 - Rettet: Finse, Trysil, Galdhøpiggen og flere andre navn ga feil sted, også for `!fare`.
 - `!rekkevidde` viser hvor mange km den siste meldingen nådde på det meste, også privat.
 - Forstår «i helgen» og steder som Aker brygge i vanlige setninger.
