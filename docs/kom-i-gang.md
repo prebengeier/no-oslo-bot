@@ -12,6 +12,7 @@
 |---|---|---|
 | `#bot` | Start med `!`, som `!vær Hamar` | Hovedpunktene i kanalen, resten privat |
 | `#bot` | Start med `@no-oslo-bot`, og skriv vanlig | Hovedpunktene i kanalen, resten privat |
+| `#test` | Som i `#bot` | Hovedpunktene i kanalen, resten privat |
 | Direkte melding | Skriv helt vanlig, uten `!` | Bare til deg |
 | `#oslo` og `#ostlandet` | Still et spørsmål med `?` om noe boten kan | Bare til deg |
 

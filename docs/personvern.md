@@ -7,6 +7,7 @@ MeshCore-kanaler med åpne navn, som `#bot`, `#oslo` og `Public`, kan leses av a
 | Hva | Lagres | Hvor lenge |
 |---|---|---|
 | Spørsmål til boten i `#bot` | Tid, navn på avsender, tekst, scope og svaret i kanalen | 30 dager |
+| Spørsmål til boten i `#test`, med `!` eller `@no-oslo-bot` først | Det samme. Andre meldinger i `#test` lagres ikke | 30 dager |
 | Private spørsmål | Tid og type spørsmål. **Ikke** navn, tekst eller svar | 30 dager |
 | Svar sendt privat | Lagres ikke | |
 | Posisjonen din | Lagres ikke | |

@@ -2,6 +2,7 @@
 
 ## 30. desember 2026
 
+- Boten svarer også i [`#test`](regler.md), når meldingen starter med `!` eller `@no-oslo-bot`.
 - Ny kommando [`!målinger`](kommandoer/nettet.md#malinger): hvor mye som er målt i `#wardriving`, og hvilke repeatere som hørte det.
 - Ny kommando [`!batteri`](kommandoer/nettet.md#batteri): spenning og oppetid for observere, og for repeatere der eieren deler tallene.
 - [Del batteriet til din egen repeater](repeater.md#del-batteri), og få varsel privat når det er lavt. Krever MeshCore 1.19.

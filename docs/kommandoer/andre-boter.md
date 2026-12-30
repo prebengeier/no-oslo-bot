@@ -1,6 +1,6 @@
 # Andre boters kommandoer
 
-Flere boter lytter i `#bot`. Kommandoer som `!ping` og `!sti` hører til dem, og de svarer i kanalen. no-oslo-bot skriver **ikke** i kanalen på disse med mindre du [skriver navnet først](#navn-forst), men sender deg et mer utfyllende svar på direkte melding.
+Flere boter lytter i `#bot` og `#test`. Kommandoer som `!ping` og `!sti` hører til dem, og de svarer i kanalen. no-oslo-bot skriver **ikke** i kanalen på disse med mindre du [skriver navnet først](#navn-forst), men sender deg et mer utfyllende svar på direkte melding.
 
 ## Slik virker det
 

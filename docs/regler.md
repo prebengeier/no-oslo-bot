@@ -7,6 +7,7 @@ Lufta deles av alle på nettet. Derfor er utgangspunktet at boten tier, og at de
 | Sted | Hva som skal til | Hva kanalen får |
 |---|---|---|
 | `#bot` | Meldingen starter med `!` eller `@no-oslo-bot` | Én kort melding |
+| `#test` | Meldingen starter med `!` eller `@no-oslo-bot`. «test» og «Selvtest» får aldri svar | Én kort melding |
 | Direkte melding | At du skriver til den | Ingenting |
 | `#oslo`, `#ostlandet` | [Den strenge regelen](#streng-regel) er oppfylt | Ingenting |
 | `#oslo`, `#ostlandet` | Noen forteller om en [ny node](#nye-noder) | Én kort melding |
