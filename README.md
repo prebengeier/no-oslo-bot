@@ -1,5 +1,7 @@
 # no-oslo-bot
 
+<img src="docs/assets/logo.svg" alt="no-oslo-bot" width="140">
+
 Dokumentasjon for **no-oslo-bot**, en svarbot på MeshCore-nettet rundt Oslo. Spør den om vær, reise, farevarsler, nyheter og selve radionettet.
 
 **📖 Les dokumentasjonen: <https://prebengeier.github.io/no-oslo-bot/>**

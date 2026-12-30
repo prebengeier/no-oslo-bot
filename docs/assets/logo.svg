@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="no-oslo-bot">
+  <defs><clipPath id="r"><circle cx="256" cy="256" r="256"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="512" height="512" fill="#12324a"/>
+    <path d="M0 372 L96 282 L168 344 L270 236 L372 346 L432 296 L512 366 V512 H0Z" fill="#2f7f6d"/>
+    <path d="M0 414 Q64 394 128 414 T256 414 T384 414 T512 414 V512 H0Z" fill="#7cc4d8"/>
+    <g fill="none" stroke="#ffd166" stroke-width="16" stroke-linecap="round">
+      <path d="M222 116 A48 48 0 0 1 290 116"/>
+      <path d="M192 84 A92 92 0 0 1 320 84"/>
+    </g>
+    <path d="M256 150 V196" stroke="#f7f4ea" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="256" cy="146" r="15" fill="#ffd166"/>
+    <path d="M162 194 H350 A36 36 0 0 1 386 230 V326 A36 36 0 0 1 350 362 H232 L184 408 V362 H162 A36 36 0 0 1 126 326 V230 A36 36 0 0 1 162 194Z" fill="#f7f4ea"/>
+    <circle cx="208" cy="266" r="21" fill="#12324a"/><circle cx="304" cy="266" r="21" fill="#12324a"/>
+    <path d="M216 312 Q256 340 296 312" fill="none" stroke="#12324a" stroke-width="13" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,5 +1,7 @@
 # no-oslo-bot
 
+![Boten som en smilende snakkeboble med antenne, foran åser og fjord](assets/logo.svg){ width=160 }
+
 En svarbot på [MeshCore](https://meshcore.io/)-nettet rundt Oslo. Den svarer på spørsmål om vær, reise, farevarsler, nyheter og selve radionettet, over LoRa og uten at du trenger mobilnett.
 
 ```text title="Spør i #bot"

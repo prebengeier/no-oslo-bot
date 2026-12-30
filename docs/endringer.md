@@ -2,6 +2,7 @@
 
 ## 30. desember 2026
 
+- Boten har fått sitt eget bilde.
 - Svarer privat på [spørsmål i `Public`](regler.md#public) om MeshCore-nettet. Skriver aldri i kanalen der.
 - Ny kommando `!observer`: hvordan du [deler det noden hører](meshcore.md#observer) med CoreScope, og får din egen node på kartet.
 - [`!tilfluktsrom`](kommandoer/fare.md#tilfluktsrom) viser koordinater du kan trykke på i MeshCore-appen, og virker uten internett. Forslag fra en bruker i `#bot`.

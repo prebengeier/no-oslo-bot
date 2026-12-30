@@ -9,8 +9,8 @@ theme:
   name: material
   language: nb
   font: false
-  icon:
-    logo: material/radio-tower
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
