@@ -10,6 +10,7 @@ Lufta deles av alle på nettet. Derfor er utgangspunktet at boten tier, og at de
 | Direkte melding | At du skriver til den | Ingenting |
 | `#oslo`, `#ostlandet` | [Den strenge regelen](#streng-regel) er oppfylt | Ingenting |
 | `#oslo`, `#ostlandet` | Noen forteller om en [ny node](#nye-noder) | Én kort melding |
+| `Public` | Et spørsmål [om MeshCore-nettet](#public) | Ingenting |
 | Andre kanaler | Svarer aldri | Ingenting |
 
 Alle meldinger fra boten starter med `[bot]` og er på høyst 130 byte.
@@ -27,6 +28,16 @@ Ingen har bedt boten om noe i disse kanalene. **Alle** kravene må være oppfylt
 7. Personen har ikke skrevet `stopp`, og har ikke nådd grensen på ti svar i døgnet.
 
 Språkmodellen brukes ikke her. Svaret går **bare på direkte melding**.
+
+## Spørsmål i Public { #public }
+
+I `Public` svarer boten bare **på direkte melding**, og bare på spørsmål om selve nettet: scope og region, deling av data, kanaler, radioinnstillinger, dekning, repeatere, sikt og høyde. Reglene er de samme som i `#oslo`, men strengere:
+
+- Høyst tre svar i døgnet til hver.
+- Vær, reise, nyheter og lignende svarer den ikke på der.
+- Spørsmål til en bestemt person eller gruppe lar den være.
+
+Eksempler den svarer på: «Hvilket scope skal jeg bruke?», «Hvor finner jeg oversikt over kanaler?» og «Kan noen se denne meldingen?».
 
 ## Nye noder { #nye-noder }
 
@@ -94,4 +105,4 @@ Får boten ikke kvittering på en privat melding, venter den et døgn før den p
 
 ## Slå den av { #stopp }
 
-Skriv `stopp` til boten på direkte melding. Da svarer den ikke lenger på det du skriver i `#oslo` og `#ostlandet`, eller på `!ping` og lignende, og den gir deg ikke råd om scope. Skriv `start` for å angre.
+Skriv `stopp` til boten på direkte melding. Da svarer den ikke lenger på det du skriver i `#oslo`, `#ostlandet` og `Public`, eller på `!ping` og lignende, og den gir deg ikke råd om scope. Skriv `start` for å angre.
