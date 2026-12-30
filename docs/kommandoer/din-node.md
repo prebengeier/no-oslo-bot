@@ -5,10 +5,13 @@
 `!rekkevidde` eller `!dekning` i `#bot` viser hvor langt akkurat den meldingen nådde, og hvem som hørte den:
 
 ```text title="Svar"
-[bot] 📶 Videresendt av 30 repeatere
-📏 Maks 108 km: NO-0001 Eksempel
-👂 4 hørte deg direkte: Eksempel A, Eksempel B
+[bot] 📶 30 repeatere, maks 108 km: Eksempel A
+👂 4 naboer siste døgn: Eksempel B +8 dB, Eksempel C, Eksempel D +1
 ```
+
+- **Første linje** gjelder meldingen du nettopp sendte: hvor mange repeatere som sendte den videre, og den fjerneste.
+- **Naboer** er de som har hørt deg direkte, uten hjelp fra andre, i de siste meldingene dine det siste døgnet.
+- **dB** er signalet hos naboen. Høyere er bedre, og verdier under 0 kan også virke fint. Tallet vises bare når naboen selv rapporterer til OsloFjordMesh, så det mangler ofte.
 
 På direkte melding kan du spørre «Hva er rekkevidden min?» eller «Hvem hører meg?». Da får du hvor langt den siste meldingen din i de åpne kanalene nådde. Deler du posisjonen, måles alt derfra:
 

@@ -4,7 +4,7 @@
 
 - [Råd om å sette opp repeater](repeater.md): utstyr og pris, batteri i kulda, plassering og kanaler. Temaene kom fra spørsmål i kanalene.
 - Lagrer [spørsmål fra kanalene uten navn](personvern.md#laering) i 30 dager, for å lære hva den bør kunne svare på.
-- `!dekning` viser hvor mange som hørte deg direkte, og hvem.
+- `!dekning` viser [naboene dine](kommandoer/din-node.md#rekkevidde) det siste døgnet, med signal der det er målt.
 - Svarene slutter med 💡 og et forslag til neste spørsmål når det er plass. Det blir ingen ekstra meldinger.
 - Forklarer hvorfor [få meldinger når Sverige](meshcore.md#sverige).
 - Boten heter nå **🤖 no-oslo-bot** i kanalene. Du kan fortsatt skrive `@no-oslo-bot`.
