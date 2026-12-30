@@ -11,6 +11,7 @@ MeshCore-kanaler med åpne navn, som `#bot`, `#oslo` og `Public`, kan leses av a
 | Svar sendt privat | Lagres ikke | |
 | Posisjonen din | Lagres ikke | |
 | `stopp` | Starten på den offentlige nøkkelen din, så boten husker valget | Til du skriver `start` |
+| Råd om scope | Starten på den offentlige nøkkelen din, scopet og tiden, så du ikke får samme råd igjen | Fjernes når et nytt råd sendes etter 30 dager |
 | Repeatere du følger | Starten på den offentlige nøkkelen din og navnet på repeaterne | Til du skriver `slutt å følge` |
 | Svar i `#oslo` og `#ostlandet` | Starten på den offentlige nøkkelen, for å telle mot grensen | Til midnatt |
 | Meldinger boten ikke svarer på | Lagres ikke | |
@@ -21,6 +22,7 @@ Alt lagres på maskinen boten kjører på.
 
 - Boten bruker posisjonen din når du skriver `her`, eller spør privat uten å nevne et sted.
 - Deler noden din posisjon, brukes den. Ellers kan boten anslå området grovt ut fra hvilke repeatere som hørte meldingene dine i de åpne kanalene.
+- Skriver du i `#bot` med et [scope som ikke passer stedet](regler.md#feil-scope), sammenligner boten det med posisjonen noden din deler. Du får beskjed privat, med en lenke som inneholder posisjonen din.
 - Svaret går bare privat, og du får beskjed når den delte posisjonen er brukt.
 - Boten svarer aldri på hvor andre personer er. `!node` viser ikke hvor personlige noder befinner seg.
 

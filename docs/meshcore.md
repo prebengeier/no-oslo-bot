@@ -56,6 +56,17 @@ Andre: no 17, europe 15, no-oslo 4, no-03 4, oslo 0
 
 **I en repeater:** Velg *New repeater* eller *Existing repeater* hos [MeshNO](https://meshno.github.io/). Legg inn alle nivåene som gjelder stedet, for eksempel `europe`, `no`, `no-ost` og `no-39` i Larvik.
 
+### Beskjed når scopet ikke passer { #feil-scope }
+
+Skriver du i `#bot` med et scope som ikke passer stedet noden din deler, får du beskjed **på direkte melding**:
+
+```text title="Scope oslo, fra en node i Oslo"
+[bot] ⚠️ Scope oslo: ingen av 25 repeatere nær deg slipper det gjennom.
+👉 Set Region Scope på kanalen: no-ost
+```
+
+Så kommer en lenke til MeshNO som er stilt inn på posisjonen din, med kanalene klare til å åpnes i appen. Når boten sier fra, står i [Når boten svarer](regler.md#feil-scope).
+
 ### Navnene { #scope-navn }
 
 | Nivå | Eksempel |

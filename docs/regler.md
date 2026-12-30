@@ -41,6 +41,15 @@ Forteller noen i `#oslo` eller `#ostlandet` at en node eller repeater er satt op
 
 Hver node omtales høyst én gang i måneden i kanalen, og det sendes høyst tre slike meldinger i døgnet.
 
+## Scope som ikke passer { #feil-scope }
+
+Skriver du i `#bot` med et scope som ikke passer stedet, sier boten fra [på direkte melding](meshcore.md#feil-scope), aldri i kanalen. Det gjelder når scopet hører til en annen landsdel eller et annet fylke, eller når få eller ingen av repeaterne nær deg slipper det gjennom.
+
+- Noden din må dele posisjon. Unntaket er scope `oslo`, som ingen kjente repeatere slipper gjennom.
+- Bare én node kan ha navnet ditt, og boten må ha den som kontakt.
+- Du får beskjed høyst én gang i måneden om samme scope. Boten sender høyst ti slike i døgnet til sammen.
+- Sender du uten scope, eller med et scope boten ikke kjenner, sier den ingenting.
+
 ## Dagens tips
 
 Kl. 12 kan boten sende ett tips i `#bot` om hva den kan hjelpe med, med lenke hit. Det er det eneste den skriver i en kanal uten at noen har skrevet noe først.
@@ -85,4 +94,4 @@ Får boten ikke kvittering på en privat melding, venter den et døgn før den p
 
 ## Slå den av { #stopp }
 
-Skriv `stopp` til boten på direkte melding. Da svarer den ikke lenger på det du skriver i `#oslo` og `#ostlandet`, eller på `!ping` og lignende. Skriv `start` for å angre.
+Skriv `stopp` til boten på direkte melding. Da svarer den ikke lenger på det du skriver i `#oslo` og `#ostlandet`, eller på `!ping` og lignende, og den gir deg ikke råd om scope. Skriv `start` for å angre.
