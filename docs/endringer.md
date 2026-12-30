@@ -8,7 +8,7 @@
 - [Andre boters kommandoer](kommandoer/andre-boter.md): mer utfyllende private svar på `!ping`, `!sti`, `!status`, `!meg` og flere, med sjekk av noden din.
 - Sier fra privat når klokka i noden din går feil, eller scopet stopper meldingene.
 - Rådet om scope i Oslo er nå `no-ost`, ikke `no-oslo`, fordi flere repeatere slipper det gjennom.
-- Boten sender ett advert i døgnet, så flere kan få private svar.
+- Boten sender et advert hver time, så flere kan få private svar.
 - Nytt, inspirert av meshcore-bot: `!regn`, `!fly`, `!hf`, `!prefiks`, `!solcelle` og `følg` for varsel om repeatere.
 - Svarene kommer raskere og kolliderer sjeldnere med spørsmålet på lufta.
 - `!rekord` heter nå `!lengst`, fordi en annen bot har `!rekord`.

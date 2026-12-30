@@ -12,7 +12,7 @@
 
 Nodene må kjenne hverandre. Send et flood advert, og skriv til boten direkte. Mislyktes en privat melding, venter boten opptil et døgn før den prøver igjen av seg selv. Skriver du til den, prøver den med en gang.
 
-Boten sender selv et advert én gang i døgnet, så nye noder får den som kontakt etter hvert.
+Boten sender selv et advert hver time, så nye noder får den som kontakt etter hvert.
 
 ## Hvorfor svarer den ikke i kanalen på !ping?
 
