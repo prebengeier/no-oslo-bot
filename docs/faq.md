@@ -12,6 +12,16 @@
 
 Nodene må kjenne hverandre. Send et flood advert, og skriv til boten direkte. Mislyktes en privat melding, venter boten opptil et døgn før den prøver igjen av seg selv. Skriver du til den, prøver den med en gang.
 
+Boten sender selv et advert én gang i døgnet, så nye noder får den som kontakt etter hvert.
+
+## Hvorfor svarer den ikke i kanalen på !ping?
+
+Fordi andre boter alt gjør det. Du får i stedet et mer utfyllende svar privat. Se [Andre boters kommandoer](kommandoer/andre-boter.md).
+
+## Boten sier at klokka mi går feil
+
+Koble noden til MeshCore-appen, så stilles den. Se [Klokka i noden](meshcore.md#klokka).
+
 ## Hvorfor fikk jeg en privat melding fra boten?
 
 Du stilte trolig et spørsmål i `#oslo` eller `#ostlandet`, fortalte om en ny node, eller skrev `!ping` eller lignende i `#bot`. Skriv `stopp` for å slippe. Se [Når boten svarer](regler.md).

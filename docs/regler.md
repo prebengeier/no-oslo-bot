@@ -55,11 +55,17 @@ Kl. 12 kan boten sende ett tips i `#bot` om hva den kan hjelpe med, med lenke hi
 
 ## Tidspunkter
 
-Boten venter noen sekunder før den svarer, så svaret ikke kolliderer med spørsmålet på lufta. Hører ingen lyttere svaret, sendes det én gang til etter rundt 20 sekunder. Private svar kommer etter meldingen i kanalen.
+Boten venter rundt fem sekunder før den svarer, så svaret ikke kolliderer med spørsmålet på lufta. Hører ingen lyttere svaret, sendes det én gang til etter rundt 20 sekunder. Private svar kommer etter meldingen i kanalen.
 
 ## Det andre boter svarer på
 
-På [`!ping`, `!node` og lignende](kommandoer/index.md#andre-boter) skriver boten aldri i kanalen. Den kan svare privat, høyst ti ganger i døgnet til hver person.
+På [`!ping`, `!sti` og lignende](kommandoer/andre-boter.md) skriver boten aldri i kanalen. Den svarer privat, når alt dette er oppfylt:
+
+1. Boten kjenner noden din, og bare én node har navnet ditt.
+2. Du har ikke skrevet `stopp`.
+3. Du har fått færre enn ti slike svar det siste døgnet.
+
+Svaret kommer omtrent 16 sekunder etter spørsmålet, så de andre botene får svare først. Kommer det ikke fram, sier boten ingenting i kanalen heller. Første gang på et døgn får du også beskjed om hvordan du slår det av.
 
 ## Grenser
 
@@ -70,7 +76,7 @@ På [`!ping`, `!node` og lignende](kommandoer/index.md#andre-boter) skriver bote
 | Spørsmål fra samme person privat | 15 på ti minutter |
 | Samme spørsmål i kanalen | Hvert femte minutt, hvert minutt for reise, avganger og rekkevidde |
 | Pause mellom to svar i kanalen | Minst 10 sekunder |
-| Private meldinger per spørsmål | Normalt høyst 4 |
+| Private meldinger per spørsmål | Normalt høyst 4, og 3 for andre boters kommandoer |
 | Forslag av typen «Mente du …?» | 15 i døgnet |
 
 Har noen andre nettopp fått det samme svaret i kanalen, får du det privat i stedet.

@@ -34,6 +34,12 @@ Scope settes per kanal: åpne kanalen i appen, og velg **Set Region Scope**. Set
 
 Hver repeater legger igjen starten på nøkkelen sin i meldingen. Med 1 byte deler mange repeatere samme verdi, og ruten kan ikke leses sikkert. Velg **2 byte** under *Default path hash size*.
 
+## Klokka i noden { #klokka }
+
+Meldinger og adverts merkes med tidspunktet fra noden. Går klokka feil, kan advertene dine bli avvist av andre noder, og meldinger kan havne i feil rekkefølge.
+
+Klokka kan nullstilles når noden mister strømmen. Den stilles igjen når du kobler noden til MeshCore-appen. Skriv `!tid` eller `!ping` i `#bot`, så sier no-oslo-bot privat fra hvis den går mer enn 45 sekunder feil.
+
 ## Kanaler
 
 | Kanal | Bruk |

@@ -2,14 +2,16 @@
 
 ## 30. desember 2026
 
-- Mer utfyllende private svar på `!ping`, `!sti`, `!status` og annet andre boter svarer på, med sjekk av noden din.
+- [Andre boters kommandoer](kommandoer/andre-boter.md): mer utfyllende private svar på `!ping`, `!sti`, `!status`, `!meg` og flere, med sjekk av noden din.
+- Sier fra privat når klokka i noden din går feil, eller scopet stopper meldingene.
+- Rådet om scope i Oslo er nå `no-ost`, ikke `no-oslo`, fordi flere repeatere slipper det gjennom.
+- Boten sender ett advert i døgnet, så flere kan få private svar.
 - Nytt, inspirert av meshcore-bot: `!regn`, `!fly`, `!hf`, `!prefiks`, `!solcelle` og `følg` for varsel om repeatere.
 - Svarene kommer raskere og kolliderer sjeldnere med spørsmålet på lufta.
 - `!rekord` heter nå `!lengst`, fordi en annen bot har `!rekord`.
 - Ny kommando `!nye` for repeatere som nettopp er satt opp.
 - Ny kommando `!feil` med nettstatus, sjekk av egen node og oppskrifter.
 - Sjekk av nye noder folk forteller om i `#oslo` og `#ostlandet`.
-- Private svar på `!ping`, `!node` og annet andre boter svarer på.
 - Tall fra meshlink.no om dekning, regioner, lufttid og vekst.
 - Ett tips om dagen i `#bot`.
 - Rettet: Finse, Trysil, Galdhøpiggen og flere andre navn ga feil sted, også for `!fare`.

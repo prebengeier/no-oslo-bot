@@ -52,20 +52,6 @@ Skriv `!hjelp` og et av ordene for å få eksempler:
 
 ## Det andre boter svarer på { #andre-boter }
 
-Kommandoer som `!ping`, `!zoom`, `!path`, `!rute`, `!test`, `!mt`, `!naboer`, `!node`, `!whoami`, `!sti`, `!finn`, `!region`, `!status`, `!meg`, `!siste`, `!rekord`, `!radio` og `!tid` hører til andre boter på nettet. De svarer i kanalen. no-oslo-bot skriver ikke der, men kan sende deg et utfyllende svar privat.
+`!ping`, `!sti`, `!status`, `!finn`, `!meg`, `!rekord` og flere hører til andre boter på nettet, og de svarer i kanalen. no-oslo-bot sender deg i stedet et utfyllende svar privat, med rekkevidde, hvem som hørte deg og en sjekk av noden din.
 
-| Kommando | Privat svar |
-|---|---|
-| `!ping` | Hopp og signal til boten, hvor mange repeatere og km du nådde, hvem som hørte deg direkte, og en sjekk av noden din |
-| `!sti`, `!path`, `!zoom`, `!rute` | Veien med navn, km og kart, og hvem som hørte deg direkte |
-| `!naboar`, `!mt` | Alle som hørte deg direkte, og de lengst unna |
-| `!status` | Om nettet virker, og en sjekk av noden din |
-| `!finn`, `!node` og et navn | Sist hørt, trafikk, dekning, regioner, naboer og kart |
-| `!whoami` | Det samme for din egen node, med sjekk av oppsettet |
-| `!region`, `!region Drammen` | Scopet du brukte, og hvilke repeaterne slipper gjennom |
-| `!meg` | Dine tall for det siste døgnet |
-| `!rekord` | Dagens lengste melding, og din egen lengste |
-| `!siste` | Travleste repeatere nå, og de som nettopp er satt opp |
-| `!radio`, `!tid` | Radioinnstillinger eller klokka, med sjekk av noden din |
-
-Sjekken av noden ser på 1 byte per hopp, scope som stopper meldingene, og om **klokka i noden går feil**. Du får høyst tre meldinger, med det viktigste først.
+Se [Andre boters kommandoer](andre-boter.md) for eksempler og hele lista.

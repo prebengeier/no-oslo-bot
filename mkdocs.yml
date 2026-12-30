@@ -63,6 +63,7 @@ nav:
       - Nyheter: kommandoer/nyheter.md
       - Din node: kommandoer/din-node.md
       - Nettet: kommandoer/nettet.md
+      - Andre boters kommandoer: kommandoer/andre-boter.md
   - Når boten svarer: regler.md
   - Personvern: personvern.md
   - Slik virker den: slik-virker-den.md
