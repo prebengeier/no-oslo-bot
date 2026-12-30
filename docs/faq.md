@@ -18,6 +18,10 @@ Boten sender selv et advert én gang i døgnet, så nye noder får den som konta
 
 Fordi andre boter alt gjør det. Du får i stedet et mer utfyllende svar privat. Se [Andre boters kommandoer](kommandoer/andre-boter.md).
 
+## Hvilket scope skal jeg bruke?
+
+På Østlandet `no-ost`, og `no` for hele landet. Bruk ikke `oslo`. Skriv `!scope` og stedet ditt for et råd som gjelder der du er. Se [Scope og region](meshcore.md#scope).
+
 ## Boten sier at klokka mi går feil
 
 Koble noden til MeshCore-appen, så stilles den. Se [Klokka i noden](meshcore.md#klokka).

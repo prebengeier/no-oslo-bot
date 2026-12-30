@@ -33,7 +33,8 @@ I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem u
 | `!sikt A til B` | Om terrenget gir fri radiosikt | [Nettet](nettet.md#sikt) |
 | `!høyde Røverkollen` | Høyde og sikt til repeatere | [Nettet](nettet.md#hoyde) |
 | `!nett`, `!puls`, `!lengst`, `!helse` | Tall om nettet | [Nettet](nettet.md#statistikk) |
-| `!scope`, `!kanaler`, `!oppsett` | Oppsett og kanaler | [Nettet](nettet.md#oppsett) |
+| `!scope Larvik` | Hvilket scope du bør bruke, og hvordan du endrer det | [MeshCore](../meshcore.md#scope) |
+| `!kanaler`, `!oppsett` | Kanaler og radioinnstillinger | [Nettet](nettet.md#oppsett) |
 | `!hjelp`, `!hjelp reise` | Oversikt, eller eksempler på et tema | |
 | `!om` | Lenke til denne dokumentasjonen. Du kan også spørre «hvem har laget deg?» | [Slik virker den](../slik-virker-den.md#hvem) |
 

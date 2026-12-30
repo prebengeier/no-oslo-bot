@@ -13,22 +13,60 @@
 
 Alle fire radioverdiene må være like hos alle for at nodene skal høre hverandre. Sett på antennen **før** du slår på noden.
 
-## Scope { #scope }
+## Scope og region { #scope }
 
-Et scope avgrenser hvor langt meldingen din sendes videre. En repeater sender bare videre de scopene den selv er satt opp med. Meldinger uten scope sendes videre der repeateren tillater det.
+Et scope, også kalt region, sier hvor langt meldingen din skal gå. En repeater sender bare videre de scopene den selv er satt opp med. Meldinger uten scope sendes videre der repeateren tillater det.
 
-Av 18 repeatere rundt Oslo med kjent oppsett 30. desember 2026 slapp så mange gjennom:
+### Hvilket bør jeg bruke? { #anbefaling }
 
-| Scope | Repeatere |
+| Du vil nå | Bruk |
 |---|---|
-| `no` | 12 |
-| `no-ost` | 11 |
-| `no-oslo` | 8 |
-| `oslo` | 0 |
+| Østlandet, også Oslo | `no-ost` |
+| Hele Norge | `no` |
+| Vestlandet, Midt-Norge, Sørlandet eller Nord-Norge | `no-vest`, `no-midt`, `no-sor` eller `no-nord` |
+| Europa | `europe` |
+| Et sted der få repeatere har tatt i bruk scope | Uten scope |
 
-Bruk altså ikke `oslo`. Med `no-ost` eller `no` når du trolig lengst. `!scope` og et sted gir dagens tall.
+**Bruk ikke `oslo`.** Ingen kjente repeatere slipper det gjennom.
 
-Scope settes per kanal: åpne kanalen i appen, og velg **Set Region Scope**. Setter du opp en repeater, hjelper [konfiguratoren til MeshNO](https://meshno.github.io/) deg med regionene.
+Det varierer mye fra sted til sted. Spør boten om ditt:
+
+```text title="!scope Oslo"
+[bot] 🏷 Oslo: bruk no-ost
+16 av 25 repeatere nær slipper det gjennom
+Andre: no 17, europe 15, no-oslo 4, no-03 4, oslo 0
+```
+
+```text title="!scope Larvik"
+[bot] 🏷 Larvik: send uten scope
+17 av 25 repeatere nær har ikke vist at de slipper scope gjennom
+```
+
+*Tall fra 30. desember 2026.* Boten anbefaler det smaleste scopet som når nesten like mange som det beste, for det sparer lufta. Har minst halvparten av repeaterne ikke vist at de slipper noe scope gjennom, anbefaler den å sende uten.
+
+### Slik endrer du det { #endre-scope }
+
+**I appen, per kanal:**
+
+1. Åpne kanalen.
+2. Velg **Set Region Scope**.
+3. Skriv scopet, for eksempel `no-ost`. La feltet stå tomt for å sende uten.
+
+**Med ferdige kanaler:** [MeshNO](https://meshno.github.io/) lager kanaler med riktig scope for stedet ditt. Velg *Companion*, finn stedet og trykk *Open in app*, eller skann koden. Privat sender boten deg en lenke som alt er stilt inn på stedet du spurte om.
+
+**I en repeater:** Velg *New repeater* eller *Existing repeater* hos [MeshNO](https://meshno.github.io/). Legg inn alle nivåene som gjelder stedet, for eksempel `europe`, `no`, `no-ost` og `no-39` i Larvik.
+
+### Navnene { #scope-navn }
+
+| Nivå | Eksempel |
+|---|---|
+| Europa | `europe` |
+| Landet | `no` |
+| Landsdel | `no-ost`, `no-vest`, `no-midt`, `no-sor`, `no-nord` |
+| Fylke | `no-39` for Vestfold, etter fylkesnummeret |
+| Kommune eller by | `no-3909` for Larvik, eller `no-alesund` |
+
+`eu` og `europe` er to ulike scope. Begge ble sendt videre av 80 repeatere den siste uken i 2026, men MeshNO bruker `europe`.
 
 ## Path hash { #path-hash }
 

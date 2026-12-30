@@ -181,6 +181,10 @@ Kl. 00 til 24, travlest 22-24
 |---|---|
 | Hvilken frekvens bruker vi? | `!oppsett` |
 | Hvilket scope skal jeg bruke? | `!scope` |
+| Hvilken region skal jeg bruke i Larvik? | `!scope Larvik` |
+| Hvordan sette region for 3256? | `!scope 3256` |
+| Skal jeg bruke eu eller europe? | `!scope eu europe` |
+| Hvordan virker scope? | `!scope forklar` |
 | Hvilke kanaler finnes? | `!kanaler` |
 | Hva kan du hjelpe med? | `!hjelp` |
 

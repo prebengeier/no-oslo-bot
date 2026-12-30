@@ -82,7 +82,9 @@ Beregningen tar med terreng, jordkrumning og 60 % av første Fresnel-sone. Trær
 
 | Kommando | Svar |
 |---|---|
-| `!scope`, `!scope Drammen` | Hvilke regioner repeaterne der slipper gjennom |
+| `!scope Larvik`, `!scope 3256` | Hvilket scope du bør bruke der, og hvordan du endrer det |
+| `!scope eu europe` | Hvilket av to scope som når lengst |
+| `!scope forklar` | Hva scope er |
 | `!kanaler` | Kanalene som har vært i bruk den siste uken |
 | `!oppsett` | Radioinnstillingene for Norge |
 

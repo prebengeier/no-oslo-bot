@@ -7,6 +7,7 @@
 | [NOAA](https://www.swpc.noaa.gov/) | Ventet Kp for nordlys, og forhold på kortbølge |
 | [adsb.lol](https://www.adsb.lol/) | Fly i nærheten, delt under [ODbL](https://opendatacommons.org/licenses/odbl/1-0/) |
 | [NASA POWER](https://power.larc.nasa.gov/) | Solinnstråling for `!solcelle` |
+| [MeshNO](https://meshno.github.io/) | Navnene på regioner, og lenker til ferdige kanaler |
 | [Entur](https://developer.entur.org/) | Avganger og reiser |
 | [Kartverket](https://www.kartverket.no/) | Stedsnavn, høyder og kommuner |
 | [DSB](https://www.dsb.no/) | Offentlige tilfluktsrom |
