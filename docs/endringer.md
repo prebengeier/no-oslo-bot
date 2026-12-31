@@ -2,6 +2,7 @@
 
 ## 31. desember 2026
 
+- Private svar på spørsmål i `#bot` og `#test` minner om at du kan skrive rett til boten, når det er plass.
 - Boten kan gi opptil 250 svar i døgnet, mot 80 før.
 
 ## 30. desember 2026
