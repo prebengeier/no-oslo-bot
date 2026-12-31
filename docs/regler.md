@@ -93,7 +93,7 @@ Svaret kommer omtrent 16 sekunder etter spørsmålet, så de andre botene får s
 
 | Grense | Verdi |
 |---|---|
-| Svar i alt | 80 i døgnet |
+| Svar i alt | 250 i døgnet |
 | Spørsmål fra samme person i `#bot` | 6 på ti minutter |
 | Spørsmål fra samme person privat | 15 på ti minutter |
 | Samme spørsmål i kanalen | Hvert femte minutt, hvert minutt for reise, avganger og rekkevidde |

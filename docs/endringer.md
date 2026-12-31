@@ -1,5 +1,9 @@
 # Endringer
 
+## 31. desember 2026
+
+- Boten kan gi opptil 250 svar i døgnet, mot 80 før.
+
 ## 30. desember 2026
 
 - Boten svarer også i [`#test`](regler.md), når meldingen starter med `!` eller `@no-oslo-bot`.
