@@ -73,7 +73,7 @@ Oppskrifter steg for steg:
 
 ## Dine tall { #meg }
 
-`!meg` viser hvor mange meldinger du har sendt det siste døgnet og hvor langt de nådde. Svaret kommer **bare privat**, aldri i kanalen.
+`@no-oslo-bot meg`, eller `meg` på direkte melding, viser hvor mange meldinger du har sendt det siste døgnet og hvor langt de nådde. Svaret kommer **bare privat**, aldri i kanalen.
 
 ## Få varsel når en repeater blir taus { #folg }
 

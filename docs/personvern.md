@@ -61,7 +61,7 @@ Tall fra observere hentes fra CoreScope, der de alt er åpne. De lagres ikke, bo
 
 ## Det boten leser fra meldingen din
 
-Når du skriver i `#bot`, ser boten veien meldingen tok, signalet, scopet og klokka i noden. Det brukes til å svare på `!spor`, `!ping` og lignende, og ligger bare i minnet til boten startes på nytt. Hvem som hørte meldingen, slås opp hos OsloFjordMesh, der det er åpent for alle.
+Når du skriver i `#bot`, ser boten veien meldingen tok, signalet, scopet og klokka i noden. Det brukes til å svare på `!spor`, `@no-oslo-bot ping` og lignende, og ligger bare i minnet til boten startes på nytt. Hvem som hørte meldingen, slås opp hos OsloFjordMesh, der det er åpent for alle.
 
 ## Hvem får se spørsmålet ditt?
 

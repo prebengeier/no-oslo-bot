@@ -81,13 +81,7 @@ Boten venter rundt fem sekunder før den svarer, så svaret ikke kolliderer med 
 
 ## Det andre boter svarer på
 
-På [`!ping`, `!sti` og lignende](kommandoer/andre-boter.md) skriver boten ikke i kanalen, med mindre du [skriver `@no-oslo-bot` først](kommandoer/andre-boter.md#navn-forst). Ellers svarer den privat, når alt dette er oppfylt:
-
-1. Boten kjenner noden din, og bare én node har navnet ditt.
-2. Du har ikke skrevet `stopp`.
-3. Du har fått færre enn ti slike svar det siste døgnet.
-
-Svaret kommer omtrent 16 sekunder etter spørsmålet, så de andre botene får svare først. Kommer det ikke fram, sier boten ingenting i kanalen heller. Første gang på et døgn får du også beskjed om hvordan du slår det av.
+På [`!ping`, `!sti` og lignende](kommandoer/andre-boter.md) svarer boten ikke, heller ikke privat, med mindre du [skriver `@no-oslo-bot` først](kommandoer/andre-boter.md#navn-forst) eller skriver til den på direkte melding.
 
 ## Grenser
 
@@ -108,4 +102,4 @@ Får boten ikke kvittering på en privat melding, venter den et døgn før den p
 
 ## Slå den av { #stopp }
 
-Skriv `stopp` til boten på direkte melding. Da svarer den ikke lenger på det du skriver i `#oslo`, `#ostlandet` og `Public`, eller på `!ping` og lignende, den gir deg ikke råd om scope, og den [lagrer ikke spørsmålene dine](personvern.md#laering) fra kanalene. Skriv `start` for å angre.
+Skriv `stopp` til boten på direkte melding. Da svarer den ikke lenger på det du skriver i `#oslo`, `#ostlandet` og `Public`, den gir deg ikke råd om scope, og den [lagrer ikke spørsmålene dine](personvern.md#laering) fra kanalene. Skriv `start` for å angre.

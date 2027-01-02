@@ -112,7 +112,7 @@ Kilde: MET, NVE
 | Hvem hører meg? | `!rekkevidde` |
 | Hva er rekkevidden min? | `!rekkevidde` |
 | Hvilken vei gikk meldingen min? | `!spor` |
-| Vis statistikken min | `!meg` |
+| Vis statistikken min | `@no-oslo-bot meg` |
 | Hvor mye er målt med wardriving? | `!målinger` |
 
 ## Hvorfor virker det ikke?
@@ -125,7 +125,7 @@ Kilde: MET, NVE
 | Private meldinger kommer ikke fram | `!feil privat` |
 | Repeateren min virker ikke | `!feil repeater` |
 
-Skriver du `!ping` i `#bot`, får du også privat beskjed om [feil i oppsettet](kommandoer/andre-boter.md#sjekk), som scope som stopper meldingene eller en klokke som går feil.
+Skriver du `@no-oslo-bot ping` i `#bot`, får du også privat beskjed om [feil i oppsettet](kommandoer/andre-boter.md#sjekk), som scope som stopper meldingene eller en klokke som går feil.
 
 ```text title="!feil sende"
 [bot] 📤 INGEN HØRER DEG
@@ -228,7 +228,7 @@ Kl. 00 til 24, travlest 22-24
     Fortell om den i `#oslo` eller `#ostlandet`, med navnet noden har. Boten sjekker om nettet hører den. Du kan også gjøre det selv:
 
     ```text
-    !node NO-0000 Eksempel
+    @no-oslo-bot node NO-0000 Eksempel
     !feil repeater
     !nye
     ```

@@ -18,7 +18,7 @@ I dag: klart fram til kvelden, deretter snø. -6 til -1°, 1,3 mm.
 
 - **Svarer når du spør.** I `#bot` starter du med `!` eller `@no-oslo-bot`. På direkte melding skriver du helt vanlig.
 - **Kort i kanalen, resten privat.** Kanalen får én melding med det viktigste. Detaljene kommer til deg.
-- **Sjekker noden din.** `!feil` og `!ping` gir deg privat beskjed om feil i oppsettet.
+- **Sjekker noden din.** `!feil` og `@no-oslo-bot ping` gir deg beskjed om feil i oppsettet.
 - **Forstår vanlig norsk.** Du trenger ikke kunne kommandoene, og skrivefeil går ofte bra.
 - **Bygger på åpne kilder.** Svarene hentes fra MET, NVE, Entur, Kartverket, NRK, OsloFjordMesh, meshlink.no og [flere](kilder.md). En språkmodell skriver aldri svaret.
 

@@ -1,5 +1,9 @@
 # Endringer
 
+## 2. januar 2027
+
+- Boten sender ikke lenger private svar på [andre boters kommandoer](kommandoer/andre-boter.md), som `!ping` og `!zoom`. Skriv `@no-oslo-bot ping` om du vil ha svar fra den.
+
 ## 31. desember 2026
 
 - Private svar på spørsmål i `#bot` og `#test` minner om at du kan skrive rett til boten, når det er plass.

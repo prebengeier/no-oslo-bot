@@ -22,7 +22,7 @@ I `#bot` skriver du kommandoene med `!`. På direkte melding kan du skrive dem u
 | `!rekkevidde` | Hvem som hørte deg | [Din node](din-node.md#rekkevidde) |
 | `!spor` | Veien meldingen din tok | [Din node](din-node.md#spor) |
 | `!feil` | Er det nettet eller meg? | [Din node](din-node.md#feil) |
-| `!meg` | Dine egne tall, bare privat | [Din node](din-node.md#meg) |
+| `@no-oslo-bot meg` | Dine egne tall, bare privat | [Din node](din-node.md#meg) |
 | `!repeater Moss` | Nærmeste aktive repeatere | [Nettet](nettet.md#repeater) |
 | `!dekning Moss` | Repeatere rundt et sted | [Nettet](nettet.md#dekning) |
 | `!målinger` | Hvor mye som er målt i `#wardriving` | [Nettet](nettet.md#malinger) |
@@ -59,6 +59,6 @@ Skriv `!hjelp` og et av ordene for å få eksempler:
 
 ## Det andre boter svarer på { #andre-boter }
 
-`!ping`, `!sti`, `!status`, `!finn`, `!meg`, `!rekord` og flere hører til andre boter på nettet, og de svarer i kanalen. no-oslo-bot sender deg i stedet et utfyllende svar privat, med rekkevidde, hvem som hørte deg og en sjekk av noden din.
+`!ping`, `!sti`, `!status`, `!finn`, `!meg`, `!rekord` og flere hører til andre boter på nettet, og de svarer i kanalen. Skriv `@no-oslo-bot ping` for å få svar fra no-oslo-bot i stedet, med rekkevidde, hvem som hørte deg og en sjekk av noden din.
 
 Se [Andre boters kommandoer](andre-boter.md) for eksempler og hele lista.
